@@ -1,0 +1,1162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+
+ <title>Search Books by Title, Author & Genre – hopepages</title>
+<meta name="description" content="Search thousands of Tamil and English fiction, non-fiction, novels, and motivational books by title, author, or genre on the hopepages online bookstore.">
+<meta name="keywords" content="search books online, find tamil books, search english novels, hopepages book search, search by author, fiction and non-fiction search">
+
+
+   <link rel="shortcut icon" href="images/icon.png" type="image/x-icon">
+
+  <style>
+    /* ---------- RESET ---------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --primary: #ff0000;
+      --primary-dark: #c20f0f;
+      --text: #000000ad;
+      --muted: #77788b;
+      --border: #e7e7ef;
+      --surface: #ffffff;
+      --background: #f7f7fb;
+      --free: #008000;
+      --radius: 16px;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* ---------- HEADER ---------- */
+    .header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      width: min(1180px, 92%);
+      margin: auto;
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.7px;
+    }
+
+    .logo span {
+      color: var(--primary);
+    }
+
+    .home-link {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .home-link:hover {
+      color: var(--primary);
+    }
+
+    /* ---------- SEARCH INTRO ---------- */
+    .search-section {
+      padding: 54px 0 30px;
+      text-align: center;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: #eeebff;
+      color: var(--primary);
+      padding: 5px 12px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .search-section h1 {
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.2;
+      letter-spacing: -1.4px;
+      margin-bottom: 12px;
+    }
+
+    .search-section > .container > p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 26px;
+    }
+
+    .search-box {
+      width: min(700px, 100%);
+      margin: auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 8px 8px 18px;
+      background: var(--surface);
+      border: 1px solid #deddea;
+      border-radius: 14px;
+      box-shadow: 0 8px 30px rgba(35, 27, 90, 0.06);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-box:focus-within {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(91, 69, 214, 0.10);
+    }
+
+    .search-icon {
+      font-size: 23px;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    .search-box input {
+      flex: 1;
+      width: 100%;
+      min-width: 0;
+      padding: 12px 0;
+      border: 0;
+      outline: none;
+      background: transparent;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    .search-box input::placeholder {
+      color: #a0a0b0;
+    }
+
+    .clear-btn {
+      border: 0;
+      background: #f0eff7;
+      color: #55536a;
+      padding: 9px 13px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .clear-btn:hover {
+      background: #e5e2f8;
+    }
+
+    .search-hint {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* ---------- FILTERS ---------- */
+    .results-section {
+      padding: 12px 0 64px;
+    }
+
+    .results-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .results-info h2 {
+      font-size: 21px;
+      letter-spacing: -0.5px;
+    }
+
+    .results-info p {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .filters {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      padding: 9px 16px;
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      background: var(--surface);
+      color: #606176;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+
+    /* ---------- RESULT GRID ---------- */
+    .result-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .result-card {
+      min-width: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .result-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(35, 27, 90, 0.09);
+    }
+
+    .card-image {
+      width: 100%;
+      height: 225px;
+      background: #eeedf5;
+      overflow: hidden;
+    }
+
+    .book-card .card-image {
+      height: 250px;
+      background: #f0eff8;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .book-card .card-image img {
+      object-fit: contain;
+    }
+
+    .image-placeholder {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-items: center;
+      color: #8a83b0;
+      font-size: 42px;
+    }
+
+    .card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      flex: 1;
+    }
+
+    .card-tag {
+      display: inline-block;
+      border-radius: 30px;
+      padding: 5px 10px;
+      background: #efedff;
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .blog-tag {
+      background: #e8f6ef;
+      color: #208354;
+    }
+
+    .card-title {
+      font-size: 19px;
+      line-height: 1.4;
+      letter-spacing: -0.3px;
+      overflow-wrap: anywhere;
+      margin-bottom: 9px;
+    }
+
+    .card-description {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+      margin-bottom: 17px;
+      overflow-wrap: anywhere;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-meta {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: auto;
+      margin-bottom: 15px;
+    }
+
+    .card-footer {
+      width: 100%;
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .price {
+      font-size: 19px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 14px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 800;
+      transition: background 0.2s;
+    }
+
+    .card-link:hover {
+      background: var(--primary-dark);
+    }
+
+    .card-link.secondary {
+      background: #f0eff8;
+      color: var(--primary);
+    }
+
+    .card-link.secondary:hover {
+      background: #e4e0fb;
+    }
+
+    /* ---------- EMPTY / LOADING STATES ---------- */
+    .empty-state {
+      grid-column: 1 / -1;
+      padding: 55px 20px;
+      text-align: center;
+      background: var(--surface);
+      border: 1px dashed #d9d7e7;
+      border-radius: var(--radius);
+    }
+
+    .empty-icon {
+      font-size: 44px;
+      margin-bottom: 12px;
+    }
+
+    .empty-state h3 {
+      font-size: 20px;
+      margin-bottom: 7px;
+    }
+
+    .empty-state p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .error-text {
+      color: #b42318 !important;
+    }
+
+    /* ---------- FOOTER ---------- */
+    .footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 22px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 900px) {
+      .result-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .search-section {
+        padding-top: 42px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .header-inner {
+        min-height: 62px;
+      }
+
+      .logo {
+        font-size: 18px;
+      }
+
+      .search-section {
+        padding: 35px 0 25px;
+      }
+
+      .search-section h1 {
+        letter-spacing: -0.7px;
+      }
+
+      .search-section > .container > p {
+        font-size: 13px;
+      }
+
+      .search-box {
+        gap: 8px;
+        padding-left: 12px;
+      }
+
+      .search-box input {
+        font-size: 13px;
+      }
+
+      .clear-btn {
+        padding: 9px 10px;
+      }
+
+      .results-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 20px;
+      }
+
+      .filters {
+        width: 100%;
+      }
+
+      .filter-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+      }
+
+      .result-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .book-card .card-image {
+        height: 260px;
+      }
+
+      .card-image {
+        height: 210px;
+      }
+
+      .card-body {
+        padding: 17px;
+      }
+
+      .card-title {
+        font-size: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <img src="images/logo.png" alt="" width="150" height="50">
+      <a href="index.html" class="home-link">← Back to Home</a>
+    </div>
+  </header>
+
+  <!-- SEARCH AREA -->
+  <section class="search-section">
+    <div class="container">
+      <span class="eyebrow">DISCOVER SOMETHING NEW</span>
+
+      <h1>Search Books & Blogs</h1>
+
+      <p>
+        Find your next favourite book or explore helpful articles.
+      </p>
+
+      <form class="search-box" id="searchForm" role="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search books, Tamil stories, reading guides..."
+          aria-label="Search books and blog posts"
+          autocomplete="off"
+        >
+
+        <button class="clear-btn" type="button" id="clearBtn">
+          Clear
+        </button>
+      </form>
+
+      <p class="search-hint">
+        Try a book title, category, author, blog topic or keyword.
+      </p>
+    </div>
+  </section>
+
+  <!-- SEARCH RESULTS -->
+  <main class="results-section">
+    <div class="container">
+
+      <div class="results-toolbar">
+        <div class="results-info" aria-live="polite">
+          <h2 id="resultsHeading">Explore all content</h2>
+          <p id="resultsCount">Loading books and blogs...</p>
+        </div>
+
+        <div class="filters" aria-label="Filter search results">
+          <button class="filter-btn active" data-filter="all" type="button">
+            All
+          </button>
+
+          <button class="filter-btn" data-filter="book" type="button">
+            Books
+          </button>
+
+          <button class="filter-btn" data-filter="blog" type="button">
+            Blogs
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="result-grid"
+        id="resultsGrid"
+        aria-live="polite"
+        aria-busy="true"
+      >
+        <div class="empty-state">
+          <div class="empty-icon">⌕</div>
+          <h3>Loading content...</h3>
+          <p>Your books and blog posts will appear here.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      © <span id="year"></span> hope pages. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Load your existing data FIRST -->
+  <script src="script.js"></script>
+
+<script>
+(() => {
+  "use strict";
+
+  // ==========================================
+  // HOPE PAGES - SEARCH ENGINE
+  // Tamil + English | Books + Blogs | Live Search
+  // ==========================================
+
+  // ---------- DOM ELEMENTS ----------
+  const searchInput = document.getElementById("searchInput");
+  const searchForm = document.getElementById("searchForm");
+  const clearBtn = document.getElementById("clearBtn");
+  const resultsGrid = document.getElementById("resultsGrid");
+  const resultsHeading = document.getElementById("resultsHeading");
+  const resultsCount = document.getElementById("resultsCount");
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  const yearElement = document.getElementById("year");
+
+  // Check required HTML elements.
+  if (
+    !searchInput ||
+    !searchForm ||
+    !clearBtn ||
+    !resultsGrid ||
+    !resultsHeading ||
+    !resultsCount
+  ) {
+    console.error(
+      "Hope Pages Search: Required search HTML elements are missing."
+    );
+    return;
+  }
+
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+
+  // ---------- GET BOOK AND BLOG DATA ----------
+  // Load script.js BEFORE this script in search.html.
+  // Keep your original BOOKS_DATA and BLOG_POSTS arrays.
+
+  function getGlobalArray(name) {
+    try {
+      if (Array.isArray(window[name])) {
+        return window[name];
+      }
+
+      // Supports top-level const/let declarations in a classic script.
+      if (name === "BOOKS_DATA" &&
+          typeof BOOKS_DATA !== "undefined" &&
+          Array.isArray(BOOKS_DATA)) {
+        return BOOKS_DATA;
+      }
+
+      if (name === "BLOG_POSTS" &&
+          typeof BLOG_POSTS !== "undefined" &&
+          Array.isArray(BLOG_POSTS)) {
+        return BLOG_POSTS;
+      }
+    } catch (error) {
+      console.warn("Could not read " + name, error);
+    }
+
+    return [];
+  }
+
+  const books = getGlobalArray("BOOKS_DATA");
+  const blogs = getGlobalArray("BLOG_POSTS");
+
+  let activeFilter = "all";
+
+  // ---------- NORMALIZE SEARCH TEXT ----------
+  function normalize(value) {
+    return String(value ?? "")
+      .normalize("NFC")
+      .toLocaleLowerCase()
+      .replace(/[\u200B-\u200D\uFEFF]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  // ---------- ESCAPE HTML ----------
+  function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, character => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[character]);
+  }
+
+  // ---------- COLLECT SEARCHABLE CONTENT ----------
+  // Searches nested arrays and objects, including:
+  // title, englishSubtitle, description, category,
+  // sections, keywords, topic, excerpt, content, etc.
+  function collectText(value, output = []) {
+    if (value === null || value === undefined) {
+      return output;
+    }
+
+    if (
+      typeof value === "string" ||
+      typeof value === "number"
+    ) {
+      output.push(String(value));
+      return output;
+    }
+
+    if (Array.isArray(value)) {
+      value.forEach(item => collectText(item, output));
+      return output;
+    }
+
+    if (typeof value === "object") {
+      const excludedKeys = [
+        "id",
+        "cover",
+        "image",
+        "url",
+        "ctaText"
+      ];
+
+      Object.entries(value).forEach(([key, item]) => {
+        if (!excludedKeys.includes(key)) {
+          collectText(item, output);
+        }
+      });
+    }
+
+    return output;
+  }
+
+  function searchableText(item) {
+    return normalize(collectText(item).join(" "));
+  }
+
+  // ---------- KEYWORD SEARCH ----------
+  // Every search word must be found somewhere in the item's text.
+  // Add English transliterations to each item's keywords array
+  // when you want English spelling to find Tamil-only content.
+  function matchesSearch(item, query) {
+    const normalizedQuery = normalize(query);
+
+    if (!normalizedQuery) {
+      return true;
+    }
+
+    const text = searchableText(item);
+
+    const words = normalizedQuery
+      .split(/\s+/)
+      .filter(Boolean);
+
+    return words.every(word => text.includes(word));
+  }
+
+  // ---------- SAFE LINKS ----------
+  function safeLink(value) {
+    const url = String(value ?? "").trim();
+
+    if (!url || /[\u0000-\u001F\u007F]/.test(url)) {
+      return "#";
+    }
+
+    // Allow only HTTP(S) absolute URLs or local relative URLs.
+    if (/^https?:\/\//i.test(url)) {
+      try {
+        const parsed = new URL(url);
+
+        if (
+          parsed.protocol === "https:" ||
+          parsed.protocol === "http:"
+        ) {
+          return parsed.href;
+        }
+      } catch (error) {
+        return "#";
+      }
+
+      return "#";
+    }
+
+    if (
+      /^(javascript|data|vbscript):/i.test(url) ||
+      url.startsWith("//") ||
+      url.startsWith("\\")
+    ) {
+      return "#";
+    }
+
+    // Permit relative links such as:
+    // blog.html?id=post-1
+    // ./blog.html
+    // ../books/book-1.html
+    // /books.html
+    if (
+      url.startsWith("/") ||
+      url.startsWith("./") ||
+      url.startsWith("../") ||
+      /^[a-zA-Z0-9_.-]+(?:\/[a-zA-Z0-9_.-]+)*(?:[?#][^\s]*)?$/.test(url)
+    ) {
+      return url;
+    }
+
+    return "#";
+  }
+
+  // ---------- ITEM HELPERS ----------
+  function getDescription(item, type) {
+    if (type === "book") {
+      return (
+        item.description ||
+        item.englishSubtitle ||
+        item.subtitle ||
+        item.category ||
+        "Explore this book."
+      );
+    }
+
+    if (item.excerpt) {
+      return item.excerpt;
+    }
+
+    if (Array.isArray(item.content)) {
+      return item.content.find(
+        paragraph => typeof paragraph === "string" && paragraph.trim()
+      ) || "Read this article to learn more.";
+    }
+
+    return "Read this article to learn more.";
+  }
+
+  function getImage(item, type) {
+    return type === "book"
+      ? item.cover || item.image || ""
+      : item.image || item.cover || "";
+  }
+
+  function getCategory(item, type) {
+    return type === "book"
+      ? item.category || "Book"
+      : item.topic || "Article";
+  }
+
+  // ---------- FIND RESULTS ----------
+  function getSearchResults(query) {
+    const results = [];
+
+    if (activeFilter === "all" || activeFilter === "book") {
+      books.forEach(book => {
+        if (matchesSearch(book, query)) {
+          results.push({
+            ...book,
+            _type: "book"
+          });
+        }
+      });
+    }
+
+    if (activeFilter === "all" || activeFilter === "blog") {
+      blogs.forEach(blog => {
+        if (matchesSearch(blog, query)) {
+          results.push({
+            ...blog,
+            _type: "blog"
+          });
+        }
+      });
+    }
+
+    return results;
+  }
+
+  // ---------- RENDER IMAGE ----------
+  function renderImage(item, type) {
+    const image = getImage(item, type);
+    const icon = type === "book" ? "📚" : "📝";
+
+    if (!image) {
+      return `
+        <div class="image-placeholder" role="img"
+             aria-label="No image available">
+          ${icon}
+        </div>
+      `;
+    }
+
+    return `
+      <img
+        src="${escapeHTML(image)}"
+        alt="${escapeHTML(item.title || "Content image")}"
+        loading="lazy"
+        onerror="
+          this.style.display='none';
+          if(this.nextElementSibling){
+            this.nextElementSibling.style.display='grid';
+          }
+        "
+      >
+      <div class="image-placeholder" style="display:none"
+           aria-label="Image unavailable">
+        ${icon}
+      </div>
+    `;
+  }
+
+  // ---------- RENDER BOOK CARD ----------
+  function renderBook(book) {
+    const title = book.title || "Untitled Book";
+    const description = getDescription(book, "book");
+    const category = getCategory(book, "book");
+    const price = book.priceLabel || "";
+    const url = safeLink(book.url);
+    const cta = book.ctaText || "View Book";
+
+    return `
+      <article class="result-card book-card">
+        <div class="card-image">
+          ${renderImage(book, "book")}
+        </div>
+
+        <div class="card-body">
+          <span class="card-tag">
+            ${escapeHTML(category)}
+          </span>
+
+          <h3 class="card-title">
+            ${escapeHTML(title)}
+          </h3>
+
+          <p class="card-description">
+            ${escapeHTML(description)}
+          </p>
+
+          <div class="card-footer">
+            <span class="price">
+              ${escapeHTML(price)}
+            </span>
+
+            <a
+              class="card-link"
+              href="${escapeHTML(url)}"
+              ${
+                /^https?:\/\//i.test(url)
+                  ? 'target="_blank" rel="noopener noreferrer"'
+                  : ""
+              }
+            >
+              ${escapeHTML(cta)}
+            </a>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  // ---------- RENDER BLOG CARD ----------
+  function renderBlog(blog) {
+    const title = blog.title || "Untitled Article";
+    const description = getDescription(blog, "blog");
+    const topic = getCategory(blog, "blog");
+    const date = blog.date || "";
+
+    // Use blog.url when provided.
+    // Otherwise, link to the blog detail page using its ID.
+    const defaultURL = blog.id
+      ? "blog.html?id=" + encodeURIComponent(blog.id)
+      : "blog.html";
+
+    const url = safeLink(blog.url || defaultURL);
+
+    return `
+      <article class="result-card blog-card">
+        <div class="card-image">
+          ${renderImage(blog, "blog")}
+        </div>
+
+        <div class="card-body">
+          <span class="card-tag blog-tag">
+            ${escapeHTML(topic)}
+          </span>
+
+          <h3 class="card-title">
+            ${escapeHTML(title)}
+          </h3>
+
+          <p class="card-description">
+            ${escapeHTML(description)}
+          </p>
+
+          <p class="card-meta">
+            ${escapeHTML(date)}
+          </p>
+
+          <div class="card-footer">
+            <span></span>
+
+            <a class="card-link secondary"
+               href="${escapeHTML(url)}">
+              Read Article →
+            </a>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  // ---------- EMPTY STATE ----------
+  function renderEmptyState(query) {
+    const noData = books.length === 0 && blogs.length === 0;
+
+    resultsGrid.innerHTML = `
+      <div class="empty-state">
+        <div class="empty-icon">
+          ${noData ? "⚠️" : "🔎"}
+        </div>
+
+        <h3>
+          ${
+            noData
+              ? "No data found"
+              : query
+                ? "No matching results"
+                : "No content available"
+          }
+        </h3>
+
+        <p>
+          ${
+            noData
+              ? "Check that script.js loads BOOKS_DATA and BLOG_POSTS before the search script."
+              : query
+                ? "Try another keyword in English or Tamil. You can also select a different filter."
+                : "Books and blog posts will appear here when data is available."
+          }
+        </p>
+      </div>
+    `;
+  }
+
+  // ---------- DISPLAY RESULTS ----------
+  function renderResults() {
+    const query = searchInput.value.trim();
+    const results = getSearchResults(query);
+
+    resultsGrid.setAttribute("aria-busy", "false");
+
+    resultsHeading.textContent = query
+      ? "Search Results"
+      : activeFilter === "book"
+        ? "Explore Books"
+        : activeFilter === "blog"
+          ? "Explore Blogs"
+          : "Explore All Content";
+
+    const bookCount = results.filter(
+      item => item._type === "book"
+    ).length;
+
+    const blogCount = results.filter(
+      item => item._type === "blog"
+    ).length;
+
+    resultsCount.textContent =
+      `${results.length} result${results.length === 1 ? "" : "s"}` +
+      ` · ${bookCount} book${bookCount === 1 ? "" : "s"}` +
+      ` · ${blogCount} blog${blogCount === 1 ? "" : "s"}`;
+
+    if (!results.length) {
+      renderEmptyState(query);
+      return;
+    }
+
+    resultsGrid.innerHTML = results.map(item =>
+      item._type === "book"
+        ? renderBook(item)
+        : renderBlog(item)
+    ).join("");
+  }
+
+  // ---------- LIVE SEARCH ----------
+  searchInput.addEventListener("input", renderResults);
+
+  searchForm.addEventListener("submit", event => {
+    event.preventDefault();
+    renderResults();
+  });
+
+  // ---------- CLEAR SEARCH ----------
+  clearBtn.addEventListener("click", () => {
+    searchInput.value = "";
+    searchInput.focus();
+    renderResults();
+  });
+
+  // ---------- BOOK / BLOG FILTERS ----------
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      const requestedFilter = button.dataset.filter;
+
+      if (!["all", "book", "blog"].includes(requestedFilter)) {
+        return;
+      }
+
+      activeFilter = requestedFilter;
+
+      filterButtons.forEach(item => {
+        const selected = item === button;
+
+        item.classList.toggle("active", selected);
+        item.setAttribute("aria-pressed", String(selected));
+      });
+
+      renderResults();
+    });
+  });
+
+  // ---------- URL SEARCH SUPPORT ----------
+  // Example: search.html?q=tiger
+  // Example: search.html?q=புலிகளின்%20நேசம்
+  const params = new URLSearchParams(window.location.search);
+  const initialQuery = params.get("q");
+
+  if (initialQuery) {
+    searchInput.value = initialQuery;
+  }
+
+  // ---------- INITIAL RENDER ----------
+  renderResults();
+
+})();
+</script>
+
+
+</body>
+</html>

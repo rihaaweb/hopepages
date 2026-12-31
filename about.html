@@ -1,0 +1,1494 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#635bdb">
+    <title>About Us | Online Tamil & English Bookstore – hopepages</title>
+<meta name="description" content="Learn more about hopepages, your trusted online bookstore for quality Tamil and English fiction, non-fiction, novels, and self-help books.">
+<meta name="keywords" content="about hopepages, hopepages bookstore, online book store india, tamil and english books, about our bookstore, fiction and non-fiction books">
+
+    <!-- Tamil Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600;700&family=Catamaran:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+          <link rel="shortcut icon" href="images/icon.png" type="image/x-icon">
+
+ <style>
+
+/* =====================================
+   HOPE PAGES - RESPONSIVE ABOUT PAGE
+   ===================================== */
+
+/* Reset */
+:root {
+    --primary: #ff0000;
+    --primary-dark: #003049;
+    --primary-light: #eeedff;
+    --heading: #20203c;
+    --text: #686982;
+    --white: #ffffff;
+    --background: #f8f8ff;
+    --border: #e9e8f4;
+    --shadow: 0 15px 45px rgba(48, 43, 108, 0.08);
+    --radius: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Hind Madurai", sans-serif;
+    color: var(--text);
+    background: var(--white);
+    font-size: 16px;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible {
+    outline: 3px solid #8c85ff;
+    outline-offset: 4px;
+    border-radius: 5px;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--heading);
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.container {
+    width: min(1140px, calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.5;
+    margin-bottom: 22px;
+    letter-spacing: -0.5px;
+}
+
+.section-title span {
+    color: var(--primary);
+}
+
+.section-heading {
+    max-width: 680px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading > p {
+    max-width: 590px;
+    margin: 0 auto;
+}
+
+/* =====================================
+   HEADER
+   ===================================== */
+
+.header {
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--heading);
+    font-family: "Catamaran", "Hind Madurai", sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.1;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 14px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 24px;
+}
+
+.logo-highlight {
+    color: var(--primary);
+}
+
+.logo small {
+    display: block;
+    margin-top: 5px;
+    font-family: "Hind Madurai", sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--text);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.nav-links > a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #55556f;
+    transition: color 0.25s ease;
+}
+
+.nav-links > a:hover,
+.nav-links > a.active {
+    color: var(--primary);
+}
+
+.nav-links .nav-button {
+    background: var(--primary);
+    color: var(--white);
+    padding: 10px 19px;
+    border-radius: 10px;
+    transition: background 0.25s ease,
+                transform 0.25s ease;
+}
+
+.nav-links .nav-button:hover {
+    background: var(--primary-dark);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   HERO
+   ===================================== */
+
+.hero {
+    min-height: 510px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(255, 255, 255, 0.8),
+            transparent 28%
+        ),
+        linear-gradient(
+            135deg,
+            #f0efff 0%,
+            #f7f5ff 45%,
+            #e7f2ff 100%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    max-width: 900px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--primary-dark);
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #e0ddff;
+    border-radius: 30px;
+    padding: 7px 19px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5.5vw, 58px);
+    letter-spacing: -1px;
+    line-height: 1.35;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-content > p {
+    max-width: 690px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+    line-height: 2;
+}
+
+.primary-button,
+.cta-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    background: var(--primary);
+    color: var(--white);
+    padding: 14px 27px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    box-shadow: 0 9px 25px rgba(99, 91, 219, 0.2);
+    transition: background 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.primary-button:hover,
+.cta-button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(99, 91, 219, 0.25);
+}
+
+.hero-note {
+    margin-top: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #555579;
+}
+
+.note-icon {
+    color: var(--primary);
+    margin-right: 7px;
+}
+
+.hero-decoration {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.decoration-one {
+    width: 220px;
+    height: 220px;
+    top: -100px;
+    right: 5%;
+    background: rgba(124, 112, 255, 0.09);
+}
+
+.decoration-two {
+    width: 180px;
+    height: 180px;
+    bottom: -100px;
+    left: 5%;
+    background: rgba(71, 170, 220, 0.1);
+}
+
+/* =====================================
+   ABOUT
+   ===================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.about-visual {
+    position: relative;
+    padding: 15px 15px 35px 0;
+}
+
+.visual-card {
+    min-height: 370px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 42px;
+    overflow: hidden;
+    border-radius: 28px;
+    background:
+        radial-gradient(
+            circle at 95% 5%,
+            rgba(255, 255, 255, 0.24),
+            transparent 32%
+        ),
+        linear-gradient(145deg, #766cf0, #5148bd);
+    box-shadow: 0 22px 50px rgba(81, 72, 189, 0.2);
+}
+
+.visual-card::after {
+    content: "";
+    position: absolute;
+    width: 210px;
+    height: 210px;
+    right: -85px;
+    bottom: -85px;
+    border: 35px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.book-icon {
+    display: grid;
+    place-items: center;
+    width: 68px;
+    height: 68px;
+    margin-bottom: 22px;
+    border-radius: 19px;
+    background: rgba(255, 255, 255, 0.18);
+    font-size: 34px;
+}
+
+.visual-label {
+    color: #e5e3ff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.visual-card h2 {
+    color: var(--white);
+    font-size: 30px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.visual-card p {
+    color: #e8e6ff;
+    font-size: 15px;
+    max-width: 300px;
+}
+
+.visual-stars {
+    margin-top: 25px;
+    color: #ffe5a0;
+    font-size: 23px;
+}
+
+.floating-badge {
+    position: absolute;
+    right: -15px;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    color: var(--heading);
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: var(--shadow);
+}
+
+.floating-badge span {
+    font-size: 24px;
+}
+
+.about-content > p {
+    margin-bottom: 18px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--primary);
+    font-weight: 700;
+    transition: color 0.25s ease;
+}
+
+.text-link:hover {
+    color: var(--primary-dark);
+}
+
+/* =====================================
+   MISSION
+   ===================================== */
+
+.mission-section {
+    background: var(--background);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.mission-card {
+    padding: 35px 29px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+    border-color: #d9d5ff;
+}
+
+.card-icon {
+    display: grid;
+    place-items: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.card-icon.purple {
+    background: #eeecff;
+}
+
+.card-icon.orange {
+    background: #fff0e4;
+}
+
+.card-icon.green {
+    background: #e6f8ed;
+}
+
+.mission-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    font-size: 15px;
+}
+
+/* =====================================
+   VALUES
+   ===================================== */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.values-content > p {
+    margin-bottom: 25px;
+}
+
+.values-list {
+    list-style: none;
+    display: grid;
+    gap: 15px;
+}
+
+.values-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #4f506c;
+    font-size: 15px;
+}
+
+.check {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+    margin-top: 2px;
+    background: #e9e7ff;
+    border-radius: 50%;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.quote-card {
+    position: relative;
+    padding: 42px;
+    overflow: hidden;
+    border: 1px solid #e5e2ff;
+    border-radius: 26px;
+    background: linear-gradient(145deg, #f1efff, #f9f8ff);
+}
+
+.quote-mark {
+    color: var(--primary);
+    font-family: Georgia, serif;
+    font-size: 95px;
+    font-weight: 700;
+    line-height: 1;
+    height: 72px;
+}
+
+.quote-card blockquote {
+    position: relative;
+    z-index: 1;
+    color: var(--heading);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.9;
+}
+
+.quote-line {
+    width: 55px;
+    height: 4px;
+    margin: 25px 0 15px;
+    border-radius: 5px;
+    background: var(--primary);
+}
+
+.quote-card > p {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+.quote-decoration {
+    position: absolute;
+    right: 15px;
+    bottom: -35px;
+    color: rgba(99, 91, 219, 0.07);
+    font-size: 160px;
+}
+
+/* =====================================
+   CATEGORIES
+   ===================================== */
+
+.categories-section {
+    background: var(--background);
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.category-card {
+    position: relative;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 29px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    border-color: #d8d3ff;
+    box-shadow: var(--shadow);
+}
+
+.category-icon {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    background: var(--primary-light);
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.category-card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.category-card p {
+    font-size: 14px;
+    padding-right: 10px;
+}
+
+.category-arrow {
+    display: grid;
+    place-items: center;
+    width: 33px;
+    height: 33px;
+    margin-top: 18px;
+    border-radius: 50%;
+    background: #f0efff;
+    color: var(--primary);
+    transition: background 0.25s ease,
+                color 0.25s ease;
+}
+
+.category-card:hover .category-arrow {
+    background: var(--primary);
+    color: var(--white);
+}
+
+/* =====================================
+   CALL TO ACTION
+   ===================================== */
+
+.cta-section {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 0;
+    background: linear-gradient(125deg, #635bdb, #5146b6);
+    text-align: center;
+}
+
+.cta-section::before,
+.cta-section::after {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.cta-section::before {
+    left: -100px;
+    top: -100px;
+}
+
+.cta-section::after {
+    right: -100px;
+    bottom: -140px;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 1;
+}
+
+.cta-icon {
+    display: inline-block;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.cta-content h2 {
+    color: var(--white);
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 18px;
+}
+
+.cta-content > p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #e8e6ff;
+    font-size: 16px;
+}
+
+.cta-button {
+    background: var(--white);
+    color: var(--primary-dark);
+    box-shadow: none;
+}
+
+.cta-button:hover {
+    background: #f0efff;
+    color: var(--primary-dark);
+    box-shadow: none;
+}
+
+/* =====================================
+   FOOTER
+   ===================================== */
+
+.footer {
+    padding-top: 65px;
+    background: #1f2039;
+    color: #c5c5da;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 55px;
+    padding-bottom: 45px;
+}
+
+.footer-logo {
+    color: var(--white);
+}
+
+.footer-logo small {
+    color: #c5c5da;
+}
+
+.footer-brand > p {
+    max-width: 340px;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+.footer-links h3 {
+    color: var(--white);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    font-size: 14px;
+    transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+    color: #aaa4ff;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 23px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 12px;
+}
+
+/* =====================================
+   TABLET
+   ===================================== */
+
+@media (max-width: 1024px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .about-grid,
+    .values-grid {
+        gap: 40px;
+    }
+
+    .visual-card {
+        padding: 30px;
+    }
+
+    .mission-card,
+    .category-card {
+        padding: 25px;
+    }
+}
+
+/* =====================================
+   MOBILE
+   ===================================== */
+
+@media (max-width: 768px) {
+    .container {
+        width: min(100% - 32px, 600px);
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 10px 17px;
+    }
+
+    .nav-links > a {
+        font-size: 13px;
+    }
+
+    .nav-links .nav-button {
+        padding: 7px 13px;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-content {
+        padding-top: 75px;
+        padding-bottom: 70px;
+    }
+
+    .hero h1 {
+        font-size: clamp(31px, 7vw, 43px);
+        letter-spacing: 0;
+    }
+
+    .hero-content > p {
+        font-size: 15px;
+    }
+
+    .hero-note {
+        font-size: 12px;
+    }
+
+    .about-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-visual {
+        max-width: 500px;
+        width: 100%;
+        margin-inline: auto;
+        padding-right: 10px;
+    }
+
+    .visual-card {
+        min-height: 330px;
+    }
+
+    .about-content {
+        order: 2;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .mission-card {
+        padding: 27px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .category-card {
+        padding: 22px 18px;
+    }
+
+    .category-card h3 {
+        font-size: 18px;
+    }
+
+    .quote-card {
+        padding: 32px;
+    }
+
+    .quote-card blockquote {
+        font-size: 21px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .cta-section {
+        padding: 70px 0;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE
+   ===================================== */
+
+@media (max-width: 480px) {
+    .container {
+        width: calc(100% - 28px);
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .logo-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+    }
+
+    .nav-links {
+        gap: 8px 13px;
+    }
+
+    .nav-links > a {
+        font-size: 12px;
+    }
+
+    .hero-content {
+        padding-top: 60px;
+        padding-bottom: 55px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-content > p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .primary-button,
+    .cta-button {
+        padding: 12px 17px;
+        font-size: 13px;
+    }
+
+    .hero-note {
+        line-height: 2;
+    }
+
+    .visual-card {
+        min-height: 300px;
+        padding: 26px;
+    }
+
+    .visual-card h2 {
+        font-size: 25px;
+    }
+
+    .floating-badge {
+        right: -5px;
+        padding: 11px 13px;
+        font-size: 12px;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        padding: 24px;
+    }
+
+    .category-card p {
+        padding-right: 20px;
+    }
+
+    .quote-card {
+        padding: 25px;
+    }
+
+    .quote-card blockquote {
+        font-size: 19px;
+        line-height: 1.9;
+    }
+
+    .cta-content h2 {
+        font-size: 28px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        font-size: 11px;
+    }
+}
+
+/* =====================================
+   ACCESSIBILITY
+   ===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+ </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+
+           <img src="images/logo.png" alt="hope pages logo image" width="150" height="50">
+
+            <nav class="nav-links" aria-label="முதன்மை வழிசெலுத்தல்">
+                <a href="index.html">Home</a>
+                <a href="#about" class="active">About</a>
+                <a href="#mission">Mission</a>
+                <!-- <a href="#values"></a> -->
+                <a href="#contact" class="nav-button">Conatct</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-decoration decoration-one"></div>
+            <div class="hero-decoration decoration-two"></div>
+
+            <div class="container hero-content">
+
+                <span class="eyebrow">
+                    ✨ எங்களைப் பற்றி
+                </span>
+
+                <h1>
+                    அறிவின் வழியில்<br>
+                    <span>நம்பிக்கையுடன்</span> பயணிப்போம்!
+                </h1>
+
+                <p>
+                    ஒவ்வொரு பக்கமும் ஒரு புதிய நம்பிக்கை!
+                    அறிவைப் பகிர்ந்து, நல்ல சிந்தனைகளை வளர்த்து,
+                    வாழ்க்கையில் முன்னேற அனைவருக்கும் உதவுவதே
+                    Hope Pages-இன் நோக்கம்.
+                </p>
+
+                <a href="#about" class="primary-button">
+                    எங்கள் பயணத்தை அறியுங்கள்
+                    <span aria-hidden="true">→</span>
+                </a>
+
+                <div class="hero-note">
+                    <span class="note-icon">♥</span>
+                    அறிவோம் · கற்போம் · வளர்வோம் · நம்பிக்கையுடன் வாழ்வோம்
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <div class="book-icon">📚</div>
+                        <span class="visual-label">உங்கள் அறிவுப் பயணம்</span>
+
+                        <h2>
+                            ஒவ்வொரு நாளும்<br>
+                            ஒரு புதிய கற்றல்!
+                        </h2>
+
+                        <p>
+                            ஒரு நல்ல சிந்தனை உங்கள் வாழ்க்கையில்
+                            புதிய மாற்றத்தை உருவாக்கலாம்.
+                        </p>
+
+                        <div class="visual-stars" aria-hidden="true">
+                            ✦ &nbsp; ✧ &nbsp; ✦
+                        </div>
+                    </div>
+
+                    <div class="floating-badge">
+                        <span>💡</span>
+                        அறிவே வளர்ச்சி
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-label">நாங்கள் யார்?</span>
+
+                    <h2 class="section-title">
+                        உங்கள் அறிவுக்கும்<br>
+                        <span>நம்பிக்கைக்கும்</span> ஒரு புதிய தொடக்கம்!
+                    </h2>
+
+                    <p>
+                        Hope Pages என்பது தமிழ் மொழியில் பயனுள்ள,
+                        எளிதில் புரிந்துகொள்ளக்கூடிய மற்றும்
+                        அர்த்தமுள்ள தகவல்களை அனைவருடனும் பகிர்ந்து
+                        கொள்ள உருவாக்கப்பட்ட இணையதளம்.
+                    </p>
+
+                    <p>
+                        குழந்தைகள், மாணவர்கள், இளைஞர்கள் மற்றும்
+                        பெரியவர்கள் என அனைத்து வயதினருக்கும் ஏற்ற
+                        கதைகள், கல்வித் தகவல்கள், பொது அறிவு,
+                        தன்னம்பிக்கைச் சிந்தனைகள் மற்றும் வாழ்க்கைப்
+                        பாடங்களை இங்கே அறிந்துகொள்ளலாம்.
+                    </p>
+
+                    <p>
+                        ஒவ்வொருவரும் புதிய விஷயங்களைக் கற்றுக்கொண்டு,
+                        தங்கள் அறிவை வளர்த்து, வாழ்க்கையை
+                        நம்பிக்கையுடன் எதிர்கொள்ள வேண்டும் என்பதே
+                        எங்கள் விருப்பம்.
+                    </p>
+
+                    <a href="#mission" class="text-link">
+                        எங்கள் நோக்கத்தைப் பாருங்கள் →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="section mission-section" id="mission">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">எங்கள் நோக்கம்</span>
+
+                    <h2 class="section-title">
+                        அறிவைப் பகிர்வோம்,<br>
+                        <span>நம்பிக்கையை விதைப்போம்!</span>
+                    </h2>
+
+                    <p>
+                        நல்ல தகவல்களும் நல்ல சிந்தனைகளும்
+                        ஒவ்வொருவரின் வாழ்க்கையிலும் நேர்மறையான
+                        மாற்றத்தை உருவாக்க உதவ வேண்டும்.
+                    </p>
+                </div>
+
+                <div class="mission-grid">
+
+                    <article class="mission-card">
+                        <div class="card-icon purple">📖</div>
+                        <h3>அறிவைப் பகிர்தல்</h3>
+                        <p>
+                            எளிய தமிழில் பயனுள்ள தகவல்களையும்
+                            புதிய அறிவையும் அனைவருக்கும் கொண்டு சேர்த்தல்.
+                        </p>
+                    </article>
+
+                    <article class="mission-card">
+                        <div class="card-icon orange">🌱</div>
+                        <h3>நல்ல பண்புகளை வளர்த்தல்</h3>
+                        <p>
+                            கதைகள் மற்றும் வாழ்க்கைப் பாடங்கள் மூலம்
+                            நேர்மை, அன்பு, பொறுமை போன்ற பண்புகளை
+                            ஊக்குவித்தல்.
+                        </p>
+                    </article>
+
+                    <article class="mission-card">
+                        <div class="card-icon green">💪</div>
+                        <h3>தன்னம்பிக்கையை ஊக்குவித்தல்</h3>
+                        <p>
+                            விடாமுயற்சி, தைரியம் மற்றும் நம்பிக்கையுடன்
+                            இலக்குகளை நோக்கி முன்னேற உதவுதல்.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="section values-section" id="values">
+            <div class="container values-grid">
+
+                <div class="values-content">
+                    <span class="section-label">எங்கள் மதிப்புகள்</span>
+
+                    <h2 class="section-title">
+                        வாழ்க்கையை<br>
+                        அழகாக்கும் <span>நல்ல சிந்தனைகள்!</span>
+                    </h2>
+
+                    <p>
+                        ஒவ்வொரு நாளும் நாம் கற்றுக்கொள்ளும் சிறிய
+                        விஷயங்களும் நமது வளர்ச்சிக்கு உதவுகின்றன.
+                        அறிவு, அன்பு மற்றும் நம்பிக்கை நிறைந்த
+                        சமூகத்தை உருவாக்குவது எங்கள் விருப்பம்.
+                    </p>
+
+                    <ul class="values-list">
+                        <li>
+                            <span class="check">✓</span>
+                            எளிமையான மற்றும் பயனுள்ள தமிழ் உள்ளடக்கம்
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            அனைத்து வயதினருக்கும் ஏற்ற தகவல்கள்
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            கல்வி மற்றும் தொடர்ச்சியான கற்றல்
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            தன்னம்பிக்கை மற்றும் நேர்மறைச் சிந்தனை
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            மனிதநேயம் மற்றும் நல்ல பண்புகள்
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="quote-card">
+                    <div class="quote-mark">“</div>
+
+                    <blockquote>
+                        வயது ஒரு தடையல்ல;
+                        கற்றலுக்கு எல்லையில்லை.
+                        ஒவ்வொரு பக்கமும் அறிவை வளர்க்கட்டும்,
+                        ஒவ்வொரு சிந்தனையும் நம்பிக்கையை விதைக்கட்டும்!
+                    </blockquote>
+
+                    <div class="quote-line"></div>
+
+                    <p>— Hope Pages</p>
+
+                    <div class="quote-decoration">✦</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Content Categories -->
+        <section class="section categories-section" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">எங்கள் உள்ளடக்கங்கள்</span>
+
+                    <h2 class="section-title">
+                        கற்பதற்கும் வளர்வதற்கும்<br>
+                        <span>பல புதிய வழிகள்!</span>
+                    </h2>
+
+                    <p>
+                        உங்களுக்குப் பிடித்த தலைப்புகளைத் தேர்ந்தெடுத்து
+                        அறிவையும் அனுபவத்தையும் வளர்த்துக்கொள்ளுங்கள்.
+                    </p>
+                </div>
+
+                <div class="categories-grid">
+
+                    <a href="stories.html" class="category-card">
+                        <span class="category-icon">🧒</span>
+                        <h3>சிறுவர் கதைகள்</h3>
+                        <p>கற்பனையும் மகிழ்ச்சியும் நிறைந்த கதைகள்.</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <a href="moral-stories.html" class="category-card">
+                        <span class="category-icon">🌟</span>
+                        <h3>நீதிக்கதைகள்</h3>
+                        <p>நல்ல பண்புகளைக் கற்றுத்தரும் கதைகள்.</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <a href="education.html" class="category-card">
+                        <span class="category-icon">🎓</span>
+                        <h3>கல்வி</h3>
+                        <p>புதிய அறிவையும் திறமைகளையும் வளர்ப்போம்.</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <a href="general-knowledge.html" class="category-card">
+                        <span class="category-icon">🌍</span>
+                        <h3>பொது அறிவு</h3>
+                        <p>உலகின் சுவாரஸ்யமான தகவல்களை அறிவோம்.</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <a href="motivation.html" class="category-card">
+                        <span class="category-icon">🚀</span>
+                        <h3>தன்னம்பிக்கை</h3>
+                        <p>நம்பிக்கையுடன் இலக்குகளை நோக்கிப் பயணிப்போம்.</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <a href="life-lessons.html" class="category-card">
+                        <span class="category-icon">🌷</span>
+                        <h3>வாழ்க்கைப் பாடங்கள்</h3>
+                        <p>வாழ்க்கையை மேம்படுத்தும் நல்ல சிந்தனைகள்.</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Call To Action -->
+        <section class="cta-section" id="contact">
+            <div class="container cta-content">
+
+                <span class="cta-icon">💜</span>
+
+                <h2>
+                    உங்கள் கற்றல் பயணத்தை<br>
+                    இன்றே தொடங்குங்கள்!
+                </h2>
+
+                <p>
+                    புதிய விஷயங்களைக் கற்போம், நல்ல சிந்தனைகளைப்
+                    பகிர்வோம், நம்பிக்கையுடன் முன்னேறுவோம்.
+                </p>
+
+                <a href="index.html #contact-section"
+                   class="cta-button">
+                    எங்களைத் தொடர்பு கொள்ளுங்கள்
+                    <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="logo footer-logo">
+                        <span>
+                            Hope Pages
+                            <small> Once you learn to read, you will be forever free</small>
+                        </span>
+                    </a>
+
+                    <p>
+                        அறிவைப் பகிர்வோம். நல்ல சிந்தனைகளை வளர்ப்போம்.
+                        நம்பிக்கையுடன் முன்னேறுவோம்.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="#about">Privacy Policy</a>
+                    <a href="#mission">Terms and Conditions</a>
+                    <a href="#categories">Author</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Social Media</h3>
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                    <a href="https://youtube.com/@kidspark-123?si=Qegka-gsSL0_V1my" target="_blank">YouTube</a>
+                    <a href="https://hopepages.gumroad.com/" target="_blank">Gumroad</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Hope Pages. All rights reserved.</p>
+                <p>அறிவோம் · கற்போம் · வளர்வோம் ♥</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

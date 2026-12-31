@@ -1,0 +1,1395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Terms and Conditions | hopepages Online Bookstore</title>
+<meta name="description" content="Read the official Terms and Conditions for using hopepages, including guidelines on book orders, payments, shipping, returns, and website usage.">
+<meta name="keywords" content="hopepages terms and conditions, terms of service, online bookstore terms, book order policy, hopepages user agreement">
+
+
+      <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#003049">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+          <link rel="shortcut icon" href="images/icon.png" type="image/x-icon">
+
+    <style>
+        /* =====================================
+           HOPE PAGES - TERMS AND CONDITIONS
+           HTML + CSS in one file
+        ===================================== */
+
+        :root {
+            --black: #000000;
+            --red: #ff0000;
+            --navy: #003049;
+            --white: #ffffff;
+            --light: #f5f8fa;
+            --muted: #555f68;
+            --border: #e3e8ec;
+            --shadow: 0 12px 35px rgba(0, 48, 73, 0.08);
+            --radius: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 110px;
+        }
+
+        body {
+            font-family: "Inter", Arial, sans-serif;
+            color: var(--black);
+            background: var(--white);
+            font-size: 15px;
+            line-height: 1.85;
+            overflow-wrap: break-word;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: var(--navy);
+            text-decoration: none;
+            transition: color 0.25s ease;
+        }
+
+        a:hover {
+            color: var(--red);
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--red);
+            outline-offset: 4px;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        .container {
+            width: min(1140px, calc(100% - 48px));
+            margin-inline: auto;
+        }
+
+        .red {
+            color: var(--red);
+        }
+
+        .navy {
+            color: var(--navy);
+        }
+
+        /* =====================================
+           HEADER
+        ===================================== */
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.035);
+        }
+
+        .header-inner {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .brand img {
+            width: 150px;
+            height: 50px;
+            object-fit: contain;
+            border-radius: 10px;
+            animation: softFloat 4s ease-in-out infinite;
+        }
+
+        .brand-name {
+            display: block;
+            color: var(--navy);
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: -0.8px;
+            line-height: 1.25;
+        }
+
+        .brand-name span {
+            color: var(--red);
+        }
+
+        .brand-tagline {
+            display: block;
+            margin-top: 4px;
+            color: #303943;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 23px;
+        }
+
+        .nav-links a {
+            color: var(--black);
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--red);
+        }
+
+        .nav-links .contact-link {
+            padding: 10px 18px;
+            color: var(--white);
+            background: var(--navy);
+            border-radius: 7px;
+        }
+
+        .nav-links .contact-link:hover {
+            color: var(--white);
+            background: var(--red);
+        }
+
+        /* =====================================
+           HERO
+        ===================================== */
+
+        .hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            padding: 82px 0 76px;
+            text-align: center;
+            background: linear-gradient(
+                135deg,
+                #f5f8fa 0%,
+                #ffffff 55%,
+                #fff3f3 100%
+            );
+        }
+
+        .hero::before,
+        .hero::after {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero::before {
+            width: 260px;
+            height: 260px;
+            top: -145px;
+            left: -60px;
+            background: rgba(0, 48, 73, 0.08);
+        }
+
+        .hero::after {
+            width: 230px;
+            height: 230px;
+            right: -80px;
+            bottom: -140px;
+            background: rgba(255, 0, 0, 0.07);
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            animation: fadeUp 0.8s ease both;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            margin-bottom: 18px;
+            padding: 7px 16px;
+            border: 1px solid #dce4e9;
+            border-radius: 30px;
+            color: var(--navy);
+            background: var(--white);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+
+        .hero h1 {
+            margin-bottom: 18px;
+            color: var(--navy);
+            font-size: clamp(34px, 5vw, 52px);
+            font-weight: 800;
+            line-height: 1.25;
+            letter-spacing: -1.5px;
+        }
+
+        .hero h1 span {
+            color: var(--red);
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: 0 auto;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .updated-label {
+            display: inline-block;
+            margin-top: 24px;
+            padding: 8px 14px;
+            border-radius: 6px;
+            background: #eaf0f4;
+            color: var(--navy);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        /* =====================================
+           CONTENT LAYOUT
+        ===================================== */
+
+        .terms-section {
+            padding: 75px 0 90px;
+        }
+
+        .terms-layout {
+            display: grid;
+            grid-template-columns: 260px minmax(0, 1fr);
+            align-items: start;
+            gap: 38px;
+        }
+
+        /* Table of contents */
+
+        .toc {
+            position: sticky;
+            top: 108px;
+            padding: 25px 20px;
+            background: var(--light);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            animation: fadeUp 0.8s ease both;
+        }
+
+        .toc h2 {
+            margin-bottom: 14px;
+            color: var(--navy);
+            font-size: 17px;
+        }
+
+        .toc ol {
+            padding-left: 20px;
+        }
+
+        .toc li {
+            margin: 8px 0;
+            padding-left: 2px;
+            color: var(--navy);
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .toc a {
+            color: #303943;
+        }
+
+        .toc a:hover {
+            color: var(--red);
+        }
+
+        /* Terms article */
+
+        .terms-content {
+            min-width: 0;
+            padding: 36px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            animation: fadeUp 0.9s ease both;
+        }
+
+        .intro-box {
+            margin-bottom: 35px;
+            padding: 22px;
+            background: #f5f8fa;
+            border-left: 4px solid var(--red);
+            border-radius: 0 10px 10px 0;
+        }
+
+        .intro-box p {
+            color: #303943;
+        }
+
+        .terms-content section {
+            margin-bottom: 34px;
+            scroll-margin-top: 110px;
+        }
+
+        .terms-content section:last-child {
+            margin-bottom: 0;
+        }
+
+        .terms-content h2 {
+            position: relative;
+            margin-bottom: 14px;
+            padding-bottom: 12px;
+            color: var(--navy);
+            font-size: 22px;
+            line-height: 1.5;
+            font-weight: 800;
+        }
+
+        .terms-content h2::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 48px;
+            height: 3px;
+            border-radius: 5px;
+            background: var(--red);
+            transition: width 0.3s ease;
+        }
+
+        .terms-content section:hover h2::after {
+            width: 80px;
+        }
+
+        .terms-content h3 {
+            margin: 19px 0 8px;
+            color: var(--black);
+            font-size: 16px;
+        }
+
+        .terms-content p {
+            margin-bottom: 13px;
+            color: #343a40;
+            font-size: 14px;
+        }
+
+        .terms-content ul {
+            margin: 12px 0 15px;
+            padding-left: 23px;
+        }
+
+        .terms-content li {
+            margin-bottom: 9px;
+            padding-left: 4px;
+            color: #343a40;
+            font-size: 14px;
+        }
+
+        .terms-content li::marker {
+            color: var(--red);
+        }
+
+        .terms-content strong {
+            color: var(--navy);
+        }
+
+        .important {
+            color: var(--red);
+            font-weight: 700;
+        }
+
+        .email-link {
+            color: var(--red);
+            font-weight: 700;
+            overflow-wrap: anywhere;
+        }
+
+        .email-link:hover {
+            color: var(--navy);
+            text-decoration: underline;
+        }
+
+        /* Contact card */
+
+        .contact-card {
+            margin-top: 25px;
+            padding: 25px;
+            background: #f5f8fa;
+            border: 1px solid #e0e7ec;
+            border-radius: 12px;
+        }
+
+        .contact-card h3 {
+            margin-top: 0;
+            color: var(--navy);
+            font-size: 20px;
+        }
+
+        .contact-card p {
+            margin-bottom: 12px;
+        }
+
+        .contact-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 8px;
+            padding: 12px 20px;
+            border-radius: 7px;
+            background: var(--navy);
+            color: var(--white);
+            font-size: 13px;
+            font-weight: 700;
+            transition: background 0.25s ease,
+                        transform 0.25s ease;
+        }
+
+        .contact-button:hover {
+            color: var(--white);
+            background: var(--red);
+            transform: translateY(-2px);
+        }
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .site-footer {
+            padding: 60px 0 0;
+            color: var(--white);
+            background: var(--navy);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 45px;
+            padding-bottom: 42px;
+        }
+
+        .footer-brand .brand-name {
+            color: var(--white);
+        }
+
+        .footer-brand .brand-tagline {
+            color: #dce5eb;
+        }
+
+        .footer-brand p {
+            max-width: 350px;
+            margin-top: 20px;
+            color: #e0e7eb;
+            font-size: 13px;
+        }
+
+        .footer-column h2 {
+            margin-bottom: 17px;
+            color: var(--white);
+            font-size: 16px;
+        }
+
+        .footer-column h2 span {
+            color: var(--red);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .footer-links a {
+            color: #e0e7eb;
+            font-size: 13px;
+        }
+
+        .footer-links a:hover,
+        .footer-links .current-page {
+            color: #ff7777;
+        }
+
+        .footer-email {
+            overflow-wrap: anywhere;
+        }
+
+        .footer-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 22px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .footer-bottom p {
+            color: #dce5eb;
+            font-size: 11px;
+        }
+
+        .footer-bottom .highlight {
+            color: #ff7777;
+        }
+
+        /* =====================================
+           ANIMATIONS
+        ===================================== */
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes softFloat {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-7px);
+            }
+        }
+
+        .contact-button:active,
+        .nav-links .contact-link:active {
+            transform: scale(0.98);
+        }
+
+        /* =====================================
+           TABLET
+        ===================================== */
+
+        @media (max-width: 900px) {
+            .header-inner {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 15px 0;
+            }
+
+            .nav-links {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px 20px;
+            }
+
+            .terms-layout {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .toc {
+                position: static;
+            }
+
+            .toc ol {
+                columns: 2;
+                column-gap: 25px;
+            }
+
+            .toc li {
+                break-inside: avoid;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 35px;
+            }
+
+            .footer-brand {
+                grid-column: 1 / -1;
+            }
+        }
+
+        /* =====================================
+           MOBILE
+        ===================================== */
+
+        @media (max-width: 600px) {
+            .container {
+                width: calc(100% - 30px);
+            }
+
+            .header-inner {
+                gap: 16px;
+            }
+
+            .brand img {
+                width: 45px;
+                height: 45px;
+            }
+
+            .brand-name {
+                font-size: 21px;
+            }
+
+            .nav-links {
+                gap: 10px 15px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .nav-links .contact-link {
+                padding: 7px 12px;
+            }
+
+            .hero {
+                padding: 58px 0;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+                letter-spacing: -0.8px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .terms-section {
+                padding: 45px 0 60px;
+            }
+
+            .terms-content {
+                padding: 22px 18px;
+            }
+
+            .terms-content h2 {
+                font-size: 20px;
+            }
+
+            .terms-content p,
+            .terms-content li {
+                font-size: 13px;
+            }
+
+            .intro-box {
+                padding: 17px;
+            }
+
+            .toc {
+                padding: 20px 17px;
+            }
+
+            .toc ol {
+                columns: 1;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-brand {
+                grid-column: auto;
+            }
+
+            .site-footer {
+                padding-top: 45px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        /* Accessibility: respect reduced motion */
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="brand"
+               aria-label="Hope Pages Home">
+
+                <!-- Place logo.png in the same folder -->
+                <img src="images/logo.png"
+                     alt="Hope Pages logo"
+                     width="52"
+                     height="52"
+                     onerror="this.style.display='none'">
+
+            
+
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <!-- <a href="privacy-policy.html">Privacy Policy</a> -->
+                <a href="terms.html" class="active"
+                   aria-current="page">Terms &amp; Conditions</a>
+                <a href="disclaimer.html">Disclaimer</a>
+                <!-- <a href="mailto:hopepages2022@gmail.com" -->
+                   <!-- class="contact-link">Contact Us</a> -->
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-content">
+
+                <span class="eyebrow">Website Guidelines</span>
+
+                <h1>
+                    Terms and <span>Conditions</span>
+                </h1>
+
+                <p>
+                    Welcome to Hope Pages. These Terms and Conditions
+                    explain the basic rules for accessing and using
+                    our website. Please read them carefully before
+                    using our content and services.
+                </p>
+
+                <span class="updated-label">
+                    Last Updated: December 8, 2026
+                </span>
+
+            </div>
+        </section>
+
+        <!-- TERMS CONTENT -->
+        <section class="terms-section">
+            <div class="container terms-layout">
+
+                <!-- TABLE OF CONTENTS -->
+                <aside class="toc">
+                    <h2>On This Page</h2>
+
+                    <ol>
+                        <li><a href="#acceptance">Acceptance of Terms</a></li>
+                        <li><a href="#about">About Hope Pages</a></li>
+                        <li><a href="#eligibility">Eligibility</a></li>
+                        <li><a href="#permitted-use">Permitted Use</a></li>
+                        <li><a href="#intellectual-property">Intellectual Property</a></li>
+                        <li><a href="#content">Website Content</a></li>
+                        <li><a href="#accuracy">Accuracy of Information</a></li>
+                        <li><a href="#external-links">External Links</a></li>
+                        <li><a href="#user-communications">User Communications</a></li>
+                        <li><a href="#privacy">Privacy</a></li>
+                        <li><a href="#disclaimer">Disclaimers</a></li>
+                        <li><a href="#liability">Limitation of Liability</a></li>
+                        <li><a href="#changes">Changes to These Terms</a></li>
+                        <li><a href="#law">Applicable Law</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ol>
+                </aside>
+
+                <!-- MAIN ARTICLE -->
+                <article class="terms-content">
+
+                    <div class="intro-box">
+                        <p>
+                            <strong>Important:</strong> Please read these
+                            Terms and Conditions before using Hope Pages.
+                            By accessing or using this website, you agree
+                            to these terms to the extent permitted by
+                            applicable law. If you do not agree, please
+                            discontinue use of the website.
+                        </p>
+                    </div>
+
+                    <!-- 1 -->
+                    <section id="acceptance">
+                        <h2>1. Acceptance of Terms</h2>
+
+                        <p>
+                            These Terms and Conditions govern your access
+                            to and use of the Hope Pages website, including
+                            its articles, stories, educational resources,
+                            and other published content.
+                        </p>
+
+                        <p>
+                            By visiting or using our website, you agree
+                            to comply with these terms and all applicable
+                            laws and regulations.
+                        </p>
+
+                        <p>
+                            If you do not agree with these terms, please
+                            stop using the website.
+                        </p>
+                    </section>
+
+                    <!-- 2 -->
+                    <section id="about">
+                        <h2>2. About Hope Pages</h2>
+
+                        <p>
+                            Hope Pages is an educational and informational
+                            website that aims to share useful knowledge,
+                            stories, positive thoughts, and learning
+                            resources with readers.
+                        </p>
+
+                        <p>Our content may include:</p>
+
+                        <ul>
+                            <li>Children's stories and moral stories.</li>
+                            <li>Educational articles and learning tips.</li>
+                            <li>General knowledge and informational content.</li>
+                            <li>Motivational stories and self-confidence articles.</li>
+                            <li>Life lessons and positive thoughts.</li>
+                        </ul>
+
+                        <p>
+                            The availability of individual topics,
+                            features, or resources may change over time.
+                        </p>
+                    </section>
+
+                    <!-- 3 -->
+                    <section id="eligibility">
+                        <h2>3. Eligibility</h2>
+
+                        <p>
+                            Hope Pages provides content for a general
+                            audience, including students, families,
+                            and adults.
+                        </p>
+
+                        <p>
+                            If you are under the age required to consent
+                            to online services under the laws applicable
+                            to you, please use the website with the
+                            involvement of a parent or legal guardian
+                            where required.
+                        </p>
+
+                        <p>
+                            Parents and guardians are encouraged to guide
+                            children's internet use and help them understand
+                            appropriate online behaviour.
+                        </p>
+                    </section>
+
+                    <!-- 4 -->
+                    <section id="permitted-use">
+                        <h2>4. Permitted Use of the Website</h2>
+
+                        <p>
+                            You may access and read our publicly available
+                            content for personal, educational, and other
+                            lawful purposes, subject to these terms.
+                        </p>
+
+                        <p>You agree not to:</p>
+
+                        <ul>
+                            <li>Use the website for unlawful or fraudulent activities.</li>
+                            <li>Attempt to disrupt or damage website operations or security.</li>
+                            <li>Upload or transmit malicious code through any available feature.</li>
+                            <li>Misrepresent our content as your own original work.</li>
+                            <li>Copy or redistribute protected content without authorization.</li>
+                            <li>Use automated methods to collect content in ways that violate applicable law or our rights.</li>
+                            <li>Interfere with other visitors' lawful use of the website.</li>
+                        </ul>
+
+                        <p>
+                            We may take reasonable steps to protect the
+                            website from misuse, subject to applicable law.
+                        </p>
+                    </section>
+
+                    <!-- 5 -->
+                    <section id="intellectual-property">
+                        <h2>5. Intellectual Property Rights</h2>
+
+                        <p>
+                            Unless otherwise stated, the original text,
+                            website design, branding, graphics, and other
+                            original materials published by Hope Pages
+                            are owned by us or used with appropriate
+                            permission.
+                        </p>
+
+                        <p>
+                            These materials are protected by applicable
+                            intellectual property laws.
+                        </p>
+
+                        <h3>What You May Do</h3>
+
+                        <ul>
+                            <li>Read and use our content for personal learning.</li>
+                            <li>Share a link to a publicly available article.</li>
+                            <li>Refer to our content with appropriate attribution where permitted.</li>
+                        </ul>
+
+                        <h3>What Requires Permission</h3>
+
+                        <ul>
+                            <li>Republishing complete articles on another website.</li>
+                            <li>Copying substantial portions of our original content.</li>
+                            <li>Commercially reproducing our original materials.</li>
+                            <li>Using our name or logo in a way that suggests endorsement or affiliation without permission.</li>
+                        </ul>
+
+                        <p>
+                            Copyright exceptions and permitted uses under
+                            applicable law remain unaffected by this section.
+                            To request permission to reproduce our content,
+                            contact us by email.
+                        </p>
+                    </section>
+
+                    <!-- 6 -->
+                    <section id="content">
+                        <h2>6. Website Content and Educational Purpose</h2>
+
+                        <p>
+                            Our articles, stories, examples, and educational
+                            materials are provided primarily for general
+                            informational and learning purposes.
+                        </p>
+
+                        <p>
+                            Content intended for children or students
+                            should be assessed by parents, guardians,
+                            and educators according to the reader's age,
+                            learning needs, and circumstances.
+                        </p>
+
+                        <p>
+                            Unless explicitly stated otherwise, our
+                            content is not a substitute for individualized
+                            professional advice.
+                        </p>
+
+                        <p>
+                            We reserve the ability to edit, update,
+                            reorganize, or remove content when appropriate.
+                        </p>
+                    </section>
+
+                    <!-- 7 -->
+                    <section id="accuracy">
+                        <h2>7. Accuracy and Availability of Information</h2>
+
+                        <p>
+                            We make reasonable efforts to publish
+                            understandable and useful information.
+                            However, we cannot guarantee that every
+                            article will always be complete, current,
+                            error-free, or suitable for every reader.
+                        </p>
+
+                        <p>
+                            Information may become outdated or may
+                            require correction as circumstances change.
+                        </p>
+
+                        <p>
+                            Website content and features may occasionally
+                            be unavailable because of maintenance,
+                            technical issues, or circumstances beyond
+                            our reasonable control.
+                        </p>
+                    </section>
+
+                    <!-- 8 -->
+                    <section id="external-links">
+                        <h2>8. Third-Party Websites and External Links</h2>
+
+                        <p>
+                            Hope Pages may link to external websites,
+                            educational resources, or third-party services
+                            for readers' convenience.
+                        </p>
+
+                        <p>
+                            These links do not necessarily mean that we
+                            endorse the external website, its operators,
+                            products, services, or opinions.
+                        </p>
+
+                        <p>
+                            We do not control third-party websites and
+                            are not responsible for their independent
+                            content, availability, security, or privacy
+                            practices, subject to applicable law.
+                        </p>
+
+                        <p>
+                            Please review the terms and privacy policies
+                            of external websites before using them.
+                        </p>
+                    </section>
+
+                    <!-- 9 -->
+                    <section id="user-communications">
+                        <h2>9. User Communications</h2>
+
+                        <p>
+                            If you contact Hope Pages by email or another
+                            communication channel that we make available,
+                            please provide accurate information relevant
+                            to your enquiry.
+                        </p>
+
+                        <p>
+                            Do not send passwords, payment card details,
+                            highly sensitive personal information, or
+                            another person's private information unless
+                            it is necessary and appropriate to do so.
+                        </p>
+
+                        <p>
+                            We may use the information you provide to
+                            review and respond to your message in
+                            accordance with our Privacy Policy and
+                            applicable law.
+                        </p>
+
+                        <p>
+                            Contacting us does not automatically establish
+                            a professional, employment, partnership, or
+                            other formal relationship.
+                        </p>
+                    </section>
+
+                    <!-- 10 -->
+                    <section id="privacy">
+                        <h2>10. Privacy and Personal Information</h2>
+
+                        <p>
+                            Your use of Hope Pages is also subject to
+                            our Privacy Policy, which explains our
+                            information-handling practices.
+                        </p>
+
+                        <p>
+                            Please read our
+                            <a href="privacy.html">
+                                <strong>Privacy Policy</strong>
+                            </a>
+                            to understand how information may be collected,
+                            used, and handled when you visit our website.
+                        </p>
+
+                        <p>
+                            We encourage all visitors to use the internet
+                            responsibly and to avoid sharing unnecessary
+                            personal information online.
+                        </p>
+                    </section>
+
+                    <!-- 11 -->
+                    <section id="disclaimer">
+                        <h2>11. Disclaimers</h2>
+
+                        <p>
+                            To the extent permitted by applicable law,
+                            the website and its content are provided
+                            on an "as is" and "as available" basis.
+                        </p>
+
+                        <p>
+                            We do not guarantee uninterrupted availability,
+                            error-free operation, or that every resource
+                            will meet each visitor's individual expectations.
+                        </p>
+
+                        <p>
+                            General educational, motivational, and
+                            informational content should not be treated
+                            as a guarantee of any particular outcome.
+                        </p>
+
+                        <p>
+                            Nothing in these terms excludes a warranty,
+                            right, or protection that cannot lawfully
+                            be excluded under applicable law.
+                        </p>
+                    </section>
+
+                    <!-- 12 -->
+                    <section id="liability">
+                        <h2>12. Limitation of Liability</h2>
+
+                        <p>
+                            To the extent permitted by applicable law,
+                            Hope Pages will not be responsible for losses
+                            arising from reliance on general website
+                            information, temporary website interruptions,
+                            or third-party websites beyond our control.
+                        </p>
+
+                        <p>
+                            This section does not exclude or limit
+                            liability where doing so is prohibited by law,
+                            including any liability that cannot lawfully
+                            be excluded or limited.
+                        </p>
+
+                        <p>
+                            Visitors remain responsible for evaluating
+                            information and deciding how to use it
+                            in their own circumstances.
+                        </p>
+                    </section>
+
+                    <!-- 13 -->
+                    <section id="changes">
+                        <h2>13. Changes to These Terms</h2>
+
+                        <p>
+                            We may revise these Terms and Conditions
+                            to reflect changes in our website,
+                            operations, or legal requirements.
+                        </p>
+
+                        <p>
+                            Updated terms will be published on this
+                            page together with a revised "Last Updated"
+                            date.
+                        </p>
+
+                        <p>
+                            If a change requires notice or consent
+                            under applicable law, we will take the
+                            steps required by that law.
+                        </p>
+
+                        <p>
+                            Please review this page periodically to
+                            remain informed about the current terms.
+                        </p>
+                    </section>
+
+                    <!-- 14 -->
+                    <section id="law">
+                        <h2>14. Applicable Law and Disputes</h2>
+
+                        <p>
+                            These terms are subject to applicable laws.
+                            Any questions or disputes relating to the
+                            website will be handled in accordance with
+                            the laws and procedures that legally apply
+                            to the relevant parties and circumstances.
+                        </p>
+
+                        <p>
+                            Where appropriate, we encourage visitors
+                            to contact us first so that concerns can
+                            be reviewed and addressed constructively.
+                        </p>
+                    </section>
+
+                    <!-- 15 -->
+                    <section id="contact">
+                        <h2>15. Contact Us</h2>
+
+                        <p>
+                            If you have any questions about these Terms
+                            and Conditions, content permissions, or
+                            website use, please contact Hope Pages.
+                        </p>
+
+                        <div class="contact-card">
+                            <h3>Hope Pages</h3>
+
+                            <p>
+                                <strong>Email Address:</strong><br>
+
+                                <a class="email-link"
+                                   href="mailto:hopepages2022@gmail.com">
+                                    hopepages2022@gmail.com
+                                </a>
+                            </p>
+
+                            <p>
+                                We welcome your questions, feedback,
+                                and content permission requests.
+                            </p>
+
+                            <a class="contact-button"
+                               href="mailto:hopepages2022@gmail.com?subject=Terms%20and%20Conditions%20Enquiry">
+                                Contact Us <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </section>
+
+                    <!-- CLOSING -->
+                    <section id="closing">
+                        <h2>Thank You for Visiting Hope Pages</h2>
+
+                        <p>
+                            Thank you for reading our Terms and Conditions
+                            and being part of the Hope Pages community.
+                            We hope our educational resources and stories
+                            help you learn, grow, and stay inspired.
+                        </p>
+
+                        <p>
+                            <strong class="important">
+                                Hope Pages — Knowledge, Growth, and Hope.
+                            </strong>
+                        </p>
+                    </section>
+
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Brand -->
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand"
+                       aria-label="Hope Pages Home">
+
+                        <img src="logo.png"
+                             alt="Hope Pages logo"
+                             width="52"
+                             height="52"
+                             loading="lazy"
+                             onerror="this.style.display='none'">
+
+                        <span>
+                            <span class="brand-name">
+                                Hope <span>Pages</span>
+                            </span>
+
+                            <span class="brand-tagline">
+                                Knowledge. Growth. Hope.
+                            </span>
+                        </span>
+
+                    </a>
+
+                    <p>
+                        Hope Pages shares educational information,
+                        inspiring stories, general knowledge, and
+                        positive ideas to encourage learning and
+                        personal growth.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h2>Quick <span>Links</span></h2>
+
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <!-- <a href="index.html#stories">Stories</a> -->
+                        <!-- <a href="index.html#education">Education</a> -->
+                        <!-- <a href="index.html#motivation">Motivation</a> -->
+                    </div>
+                </div>
+
+                <!-- Legal -->
+                <div class="footer-column">
+                    <h2>Legal &amp; <span>Support</span></h2>
+
+                    <div class="footer-links">
+                        <a href="privacy-policy.html">Privacy Policy</a>
+
+                        <a href="terms.html"
+                           class="current-page"
+                           aria-current="page">
+                            Terms &amp; Conditions
+                        </a>
+
+                        <a href="disclaimer.html">Disclaimer</a>
+
+                        <a href="mailto:hopepages2022@gmail.com">
+                            Contact Us
+                        </a>
+
+                        <a class="footer-email"
+                           href="mailto:hopepages2022@gmail.com">
+                            hopepages2022@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 Hope Pages. All rights reserved.
+                </p>
+
+                <p>
+                    Made with <span class="highlight">♥</span>
+                    for curious minds.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

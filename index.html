@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Buy Books Online | Best Fiction & Non-Fiction – hopepages</title>
+  <meta name="keywords" content="hopepages, buy books online, tamil books online, english books online, fiction books, non-fiction books, tamil novels, self-help books in tamil, online bookstore india, தமிழ் புத்தகங்கள், தமிழ் நாவல்கள், தன்னம்பிக்கை நூல்கள், ஆன்லைன் புத்தகக் கடை">
+  <meta name="description" content="உங்களுக்குப் பிடித்த நாவல்கள், தன்னம்பிக்கை நூல்கள் மற்றும் சிறந்த தமிழ், ஆங்கிலப் புத்தகங்களை hopepages தளத்தில் எளிதாகத் தேடி வாங்குங்கள்.">
+
+  <!-- Google Fonts: Poppins (English) & Noto Sans Tamil (Tamil) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for clean, consistent UI & category icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="shortcut icon" href="images/icon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip to Main Content for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== HEADER (WHITE BACKGROUND) ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-container">
+      <!-- Replaceable Logo Image -->
+      <a href="#top" class="brand-logo" aria-label="Hope Pages Home">
+        <img src="images/logo.png" alt="Hope Pages Logo" width="160" height="44" />
+      </a>
+
+      <!-- Desktop & Mobile Navigation -->
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#top" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="#free-books-section" class="nav-link">Free Books</a></li>
+          <li><a href="#blog-section" class="nav-link">Blog</a></li>
+          <li><a href="#contact-section" class="nav-link">Contact</a></li>
+
+        </ul>
+        <div class="mobile-nav-extra">
+          <a href="https://www.amazon.in/stores/author/B0CGZGFM3H" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">20+ Follow Us</a>
+        </div>
+      </nav>
+
+      <!-- Header Right Actions -->
+      <div class="header-actions">
+        <!-- Search Button: Opens instant search panel AND supports linking to search.html -->
+        <a href="search.html">
+
+      
+        <button 
+          type="button"
+          class="icon-btn search-toggle-btn"
+        >
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+
+          </a>
+
+        <!-- Configurable Follow Button (Desktop) -->
+        <a
+          href="https://www.amazon.in/stores/author/B0CGZGFM3H"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary header-follow-btn"
+          id="header-follow-link"
+        >
+          20+ Follow
+        </a>
+
+        <!-- Mobile Hamburger Menu Toggle -->
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Live Search Drawer -->
+    <!-- <div class="search-drawer" id="search-overlay" hidden>
+      <div class="container search-drawer-inner">
+        <form class="search-form" id="site-search-form" role="search">
+          <label for="site-search-input" class="sr-only">Search books, categories, or blog posts</label>
+          <div class="search-input-wrap">
+            <i class="fa-solid fa-magnifying-glass search-input-icon" aria-hidden="true"></i>
+            <input
+              type="search"
+              id="site-search-input"
+              class="search-input"
+              placeholder="Search books, Tamil titles, categories, or blog topics..."
+              autocomplete="off"
+            />
+            <button type="button" class="search-clear-btn" id="search-clear-btn" aria-label="Clear search" hidden>
+              <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+          </div>
+          Direct link to your existing search.html page
+          <a href="search.html" class="btn btn-outline search-page-link" title="Open dedicated search page">
+            Full Search
+          </a>
+        </form>
+
+        Instant Front-End Search Results Container
+        <div class="search-results-panel" id="search-results-panel" aria-live="polite" hidden></div>
+      </div>
+    </div> -->
+
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="main-content">
+
+    
+<section id="hope-hero">
+  <div class="hope-hero-content">
+    <p class="hope-hero-tagline">YOUR NEXT CHAPTER STARTS HERE</p>
+
+    <h1 class="hope-hero-title">
+      Welcome to <span>Hope Pages</span>
+    </h1>
+
+    <p class="hope-hero-description">
+      Discover stories that inspire your mind, touch your heart,
+      and open the door to endless possibilities.
+      Find your next favorite book with us.
+    </p>
+
+    <div class="hope-hero-buttons">
+      <a href="#categories-heading" class="hope-btn hope-btn-order">
+        Order Now
+      </a>
+
+      <a href="https://www.amazon.in/stores/author/B0CGZGFM3H" target="_blank" class="hope-btn hope-btn-about">
+        Follow us
+      </a>
+    </div>
+
+    <p class="hope-hero-note">
+      Every book opens a new world.
+    </p>
+  </div>
+
+  <div class="hope-hero-visual">
+    <div class="hope-book-glow"></div>
+
+    <img
+      class="hope-hero-image"
+      src="images/hero-section-image.jpeg"
+      alt="A collection of books ready to inspire your next adventure"
+    />
+
+    <div class="hope-hero-badge">
+      <span class="hope-badge-icon">✦</span>
+      <span>Stories worth sharing</span>
+    </div>
+  </div>
+</section>
+
+    
+    <!-- ==================== CATEGORIES SECTION ==================== -->
+    <section class="categories-section" aria-labelledby="categories-heading">
+      <div class="container">
+        <h2 id="categories-heading" class="section-heading">Categories</h2>
+
+        <div class="categories-grid" role="list">
+          <a href="#kids-books-section" class="category-item" role="listitem">
+            <span class="category-circle">
+              <i class="fa-solid fa-children" aria-hidden="true"></i>
+            </span>
+            <span class="category-label">Kids Books</span>
+          </a>
+
+          <a href="author.html" class="category-item" role="listitem">
+            <span class="category-circle">
+              <!-- <i class="fa-solid fa-hands-praying" aria-hidden="true"></i> -->
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </span>
+            <span class="category-label">Author</span>
+          </a>
+
+          <a href="https://www.amazon.in/stores/author/B0CGZGFM3H" class="category-item" role="listitem" target="_blank">
+            <span class="category-circle">
+              <i class="fa-brands fa-amazon" aria-hidden="true"></i>
+            </span>
+            <span class="category-label">Amazon Books</span>
+          </a>
+
+          <a href="#free-books-section" class="category-item" role="listitem">
+            <span class="category-circle category-circle-green">
+              <span class="free-badge-pill">FREE</span>
+            </span>
+            <span class="category-label">Free Books</span>
+          </a>
+
+          <a href="#blog-section" class="category-item" role="listitem">
+            <span class="category-circle">
+              <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+            </span>
+            <span class="category-label">Read</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BOOK CAROUSEL SECTIONS ==================== -->
+    <!-- 1. Recommended Books -->
+    <section class="book-section" id="recommended-section" aria-labelledby="recommended-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="recommended-heading" class="section-heading">Recommended Books</h2>
+          <div class="section-controls">
+            <div class="carousel-nav-buttons" aria-label="Recommended Books scroll controls">
+              <!-- <button type="button" class="carousel-arrow" data-carousel-prev="recommended-track" aria-label="Scroll left">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next="recommended-track" aria-label="Scroll right">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button> -->
+            </div>
+            <!-- <a href="#amazon-books-section" class="view-more-link">View More</a> -->
+          </div>
+        </div>
+
+        <div class="book-carousel" id="recommended-track" data-category="recommended" tabindex="0" aria-label="Recommended Books list"></div>
+      </div>
+    </section>
+
+    <!-- 2. Top Selling Books
+    <section class="book-section" id="top-selling-section" aria-labelledby="top-selling-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="top-selling-heading" class="section-heading">Top Selling Books</h2>
+          <div class="section-controls">
+            <div class="carousel-nav-buttons" aria-label="Top Selling Books scroll controls">
+              <button type="button" class="carousel-arrow" data-carousel-prev="top-selling-track" aria-label="Scroll left">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next="top-selling-track" aria-label="Scroll right">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a href="#amazon-books-section" class="view-more-link">View More</a>
+          </div>
+        </div>
+
+        <div class="book-carousel" id="top-selling-track" data-category="topSelling" tabindex="0" aria-label="Top Selling Books list"></div>
+      </div>
+    </section> -->
+
+    <!-- 3. Kids Books -->
+    <section class="book-section" id="kids-books-section" aria-labelledby="kids-books-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="kids-books-heading" class="section-heading">Kids Books</h2>
+          <div class="section-controls">
+            <div class="carousel-nav-buttons" aria-label="Kids Books scroll controls">
+              <!-- <button type="button" class="carousel-arrow" data-carousel-prev="kids-books-track" aria-label="Scroll left">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next="kids-books-track" aria-label="Scroll right">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button> -->
+            </div>
+            <!-- <a href="#free-books-section" class="view-more-link">View More</a> -->
+          </div>
+        </div>
+
+        <div class="book-carousel" id="kids-books-track" data-category="kids" tabindex="0" aria-label="Kids Books list"></div>
+      </div>
+    </section>
+
+    <!-- 4. Free Books -->
+    <section class="book-section" id="free-books-section" aria-labelledby="free-books-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="free-books-heading" class="section-heading">Free Books</h2>
+          <div class="section-controls">
+            <div class="carousel-nav-buttons" aria-label="Free Books scroll controls">
+              <!-- <button type="button" class="carousel-arrow" data-carousel-prev="free-books-track" aria-label="Scroll left">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next="free-books-track" aria-label="Scroll right">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button> -->
+            </div>
+            <!-- <a href="#free-books-section" class="view-more-link">View More</a> -->
+          </div>
+        </div>
+        <p class="section-subnote">Authorized free digital editions and printable activity sheets ready for instant download.</p>
+
+        <div class="book-carousel" id="free-books-track" data-category="free" tabindex="0" aria-label="Free Books list"></div>
+      </div>
+    </section>
+
+    <!-- 5. Devotional Books
+    <section class="book-section" id="devotional-books-section" aria-labelledby="devotional-books-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="devotional-books-heading" class="section-heading">Devotional Books</h2>
+          <div class="section-controls">
+            <div class="carousel-nav-buttons" aria-label="Devotional Books scroll controls">
+              <button type="button" class="carousel-arrow" data-carousel-prev="devotional-books-track" aria-label="Scroll left">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next="devotional-books-track" aria-label="Scroll right">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a href="#amazon-books-section" class="view-more-link">View More</a>
+          </div>
+        </div>
+
+        <div class="book-carousel" id="devotional-books-track" data-category="devotional" tabindex="0" aria-label="Devotional Books list"></div>
+      </div>
+    </section> -->
+
+    <!-- 6. Amazon Books (Affiliate Section)
+    <section class="book-section" id="amazon-books-section" aria-labelledby="amazon-books-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="amazon-books-heading" class="section-heading">Amazon Books</h2>
+          <div class="section-controls">
+            <div class="carousel-nav-buttons" aria-label="Amazon Books scroll controls">
+              <button type="button" class="carousel-arrow" data-carousel-prev="amazon-books-track" aria-label="Scroll left">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next="amazon-books-track" aria-label="Scroll right">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a href="#affiliate-disclosure" class="view-more-link">Disclosure</a>
+          </div>
+        </div>
+
+        Clear Amazon Affiliate Disclosure
+        <div class="affiliate-notice" id="affiliate-disclosure" role="note">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <p>
+            <strong>Affiliate Disclosure:</strong> Some links in this section are Amazon affiliate links. If you click through and make a qualifying purchase, Hope Pages may earn a commission at no additional cost to you. Sample prices shown are for reference only; verify current pricing on Amazon.
+          </p>
+        </div>
+
+        <div class="book-carousel" id="amazon-books-track" data-category="amazon" tabindex="0" aria-label="Amazon Books list"></div>
+      </div>
+    </section> -->
+
+    <!-- ==================== BLOG POSTS SECTION ==================== -->
+    <section class="blog-section" id="blog-section" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="blog-heading" class="section-heading">Blog Posts</h2>
+          <div class="section-controls">
+            <div class="carousel-nav-buttons" aria-label="Blog Posts scroll controls">
+              <!-- <button type="button" class="carousel-arrow" data-carousel-prev="blog-track" aria-label="Scroll left">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next="blog-track" aria-label="Scroll right">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button> -->
+            </div>
+            <!-- <a href="#blog-section" class="view-more-link" id="toggle-all-blogs-btn">View All Blog Posts</a> -->
+          </div>
+        </div>
+
+        <div class="blog-carousel" id="blog-track" tabindex="0" aria-label="Blog articles"></div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT US SECTION ==================== -->
+    <section class="about-section" id="about-section" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img
+            src="images/about-banner.jpeg"
+            alt="Collection of inspiring books and study guides at Hope Pages"
+            class="about-image"
+            loading="lazy"
+            width="520"
+            height="360"
+          />
+        </div>
+        <div class="about-content">
+          <span class="hero-badge">About Hope Pages</span>
+          <h2 id="about-heading" class="section-heading">Inspiring Readers Through Meaningful Books</h2>
+          <p>
+            Hope Pages is an online book discovery platform created to help readers of all ages find uplifting books, children’s activity titles, devotional literature, and free downloadable reading resources in both English and Tamil.
+          </p>
+          <p>
+            Whether you are looking for curated recommendations available on Amazon, instant digital editions via Gumroad, or practical articles to build a daily reading habit, Hope Pages brings trusted resources together in one welcoming place.
+          </p>
+          <a href="#recommended-section" class="btn btn-primary">Explore Books</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT US SECTION ==================== -->
+    <section class="contact-section" id="contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-wrapper">
+          <h2 id="contact-heading" class="contact-title">Contact us</h2>
+          <p class="contact-subtitle">Have a question about a book, resource, or collaboration? Send us a note below.</p>
+
+          <!--
+            NOTE FOR PRODUCTION:
+            Connect this form's `action` attribute or set `SITE_CONFIG.contactFormEndpoint` in script.js
+            to a form endpoint (e.g., Formspree, Web3Forms, Basin, or your own backend API) to receive real emails.
+          -->
+          <form class="contact-form" id="contact-form" action="mailto:hopepages2022@gmail.com" method="post" enctype="text/plain" novalidate>
+            <div class="form-row-two">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Name"
+                  required
+                />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-control"
+                  placeholder="Email"
+                  required
+                />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Subject <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                class="form-control"
+                placeholder="Subject"
+                required
+              />
+              <span class="field-error" id="error-subject" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message <span aria-hidden="true">*</span></label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                class="form-control form-textarea"
+                placeholder="Message"
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-submit">Submit</button>
+            </div>
+
+            <div class="form-status" id="contact-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Brand Column -->
+      <div class="footer-brand-col">
+        <a href="#top" class="footer-logo-box" aria-label="Hope Pages Home">
+          <img src="images/logo.png" alt="Hope Pages Logo" width="150" height="42" loading="lazy" />
+        </a>
+        <p class="footer-tagline">
+          Once you learn to read, you will be forever free
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms and Conditions</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+          <li><a href="#contact-section">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Social Media</h3>
+        <ul class="footer-links">
+          <li>
+            <a href="https://www.instagram.com/_hope_pages" target="_blank" rel="noopener noreferrer" id="footer-instagram-link">
+              Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://youtube.com/@kidspark-123?si=Qegka-gsSL0_V1my" target="_blank" rel="noopener noreferrer" id="footer-youtube-link">
+              YouTube
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Shop & Resources -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Shop &amp; Resources</h3>
+        <ul class="footer-links">
+          <li><a href="https://www.amazon.in/stores/author/B0CGZGFM3H">Amazon</a></li>
+          <li><a href="https://hopepages.gumroad.com/">Gumroad</a></li>
+          <li><a href="#free-books-section">Free Books</a></li>
+          <li><a href="#blog-section">Blog</a></li>
+          <!-- <li><a href="#affiliate-disclosure">Affiliate Disclosure</a></li> -->
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> Hope Pages. All rights reserved.</p>
+        <p> Designed & Developed by Rihaa Web</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== REUSABLE READER / POLICY MODAL ==================== -->
+  <div class="modal-backdrop" id="info-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <span class="modal-badge" id="modal-category">Article</span>
+        <button type="button" class="icon-btn modal-close-btn" id="modal-close-btn" aria-label="Close dialog">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-title" class="modal-title">Title</h2>
+        <p class="modal-meta" id="modal-meta"></p>
+        <div class="modal-content-text" id="modal-content-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Optional Official Gumroad Overlay Script -->
+  <!-- <script src="https://gumroad.com/js/gumroad.js" defer></script> -->
+  <script src="script.js"></script>
+</body>
+</html>
