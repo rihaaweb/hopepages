@@ -131,7 +131,7 @@ const BOOKS_DATA = [
     description: 'A fun fruit coloring book with 20 pages of simple fruit illustrations for kids to color and enjoy.',
     priceLabel: 'Free',
     type: 'free',
-    url: './gumroad/kids-Fruit-Coloring-Book-for-free.html', // Replace with your authorized PDF path
+    url: '/gumroad/kids-Fruit-Coloring-Book-for-free.html', // Replace with your authorized PDF path
     ctaText: 'Free Download',
     keywords: ["பழங்கள் வண்ணம் தீட்டுதல்", "குழந்தைகள் ஓவியம்", "பழங்களின் பெயர்கள்", "free fruit coloring book", "kids coloring pages", "preschool activities", "fruit activity book"]
   },
