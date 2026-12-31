@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hope Pages – என் எழுத்துப் பயணம், என் கனவுகள்! | ஹரி பிரசாத் மு.</title>
+<meta name="description" content="எழுத்தாளர் ஹரி பிரசாத் மு. (Hari Prasath M) அவர்களின் எழுத்துப் பயணம், இலக்கியக் கனவுகள் மற்றும் Hope Pages உருவான கதையை இங்கே அறிந்து கொள்ளுங்கள்.">
+<meta name="keywords" content="ஹரி பிரசாத் மு, ஹரிபிரசாத், எழுத்துப் பயணம், தமிழ் எழுத்தாளர், Hope Pages, Hari Prasath M, Tamil writer journey, Tamil author blog, தமிழ் இலக்கியம், எழுத்தாளர் கனவுகள், தன்னம்பிக்கை எழுத்தாளர்">
+
+
+  <!-- Google Fonts: Noto Sans Tamil & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for clean, consistent UI & category icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <link rel="shortcut icon" href="../images/icon.png" type="image/x-icon">
+  <style>
+    :root {
+  --bg-main: #ffffff;
+  --bg-soft: #f8fafc;
+  --green-primary: #ff0000;
+  --green-dark: #003049;
+  --green-light: #dcfce7;
+  --red-btn: #dc2626;
+  --red-btn-hover: #b91c1c;
+  --navy-footer: #0f172a;
+  --text-dark: #1e293b;
+  --text-muted: #475569;
+  --border-color: #e2e8f0;
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans Tamil', 'Poppins', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  line-height: 1.85;
+  font-size: 16px;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+
+/* Blog Layout */
+.blog-wrapper {
+  padding: 40px 0 70px;
+}
+
+.blog-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--green-light);
+  color: var(--green-dark);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 14px;
+}
+
+.blog-title {
+  font-size: clamp(1.65rem, 3.8vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.author-meta {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 22px;
+}
+
+.hero-quote {
+  background: var(--bg-soft);
+  border-left: 4px solid var(--green-primary);
+  padding: 18px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: var(--green-dark);
+  font-size: 1.05rem;
+  text-align: left;
+  margin: 20px 0;
+}
+
+/* Banner Image */
+.banner-box {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 42px;
+  background-color: var(--bg-soft);
+}
+
+.banner-img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.banner-box:hover .banner-img {
+  transform: scale(1.03);
+}
+
+/* Sections */
+.blog-section {
+  margin-bottom: 46px;
+}
+
+.blog-section h2 {
+  font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+  color: var(--green-dark);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--green-light);
+}
+
+.blog-section p {
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+
+/* Book Covers Grid */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.book-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--green-primary);
+}
+
+.book-cover-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  background: #f1f5f9;
+}
+
+.book-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.book-card:hover .book-cover {
+  transform: scale(1.06);
+}
+
+.year-tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: var(--green-primary);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.book-info {
+  padding: 16px;
+  flex: 1;
+}
+
+.book-info h3 {
+  font-size: 1.08rem;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.book-info p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+/* Callout & Mini Story Cards */
+.callout-box {
+  background: var(--green-light);
+  border-left: 5px solid var(--green-primary);
+  padding: 20px 24px;
+  border-radius: 10px;
+  margin-top: 18px;
+}
+
+.callout-box.warning-tint {
+  background: #fef2f2;
+  border-left-color: var(--red-btn);
+}
+
+.three-stories-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 18px;
+}
+
+.mini-story-card {
+  background: var(--bg-soft);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 22px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.mini-story-card:hover {
+  transform: translateX(6px);
+  border-color: var(--green-primary);
+}
+
+.mini-story-card h3 {
+  color: var(--green-dark);
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+/* Closing Section */
+.blog-closing {
+  background: var(--bg-soft);
+  border-radius: 16px;
+  padding: 32px 28px;
+  border: 1px solid var(--border-color);
+}
+
+.blog-closing h2 {
+  color: var(--green-dark);
+  margin-bottom: 16px;
+}
+
+.closing-motto {
+  font-weight: 700;
+  color: var(--green-dark);
+  font-size: 1.05rem;
+  margin: 20px 0;
+}
+
+.author-signature {
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px dashed #cbd5e1;
+}
+
+.author-signature h3 {
+  color: var(--text-dark);
+  font-size: 1.25rem;
+  margin: 4px 0;
+}
+
+.author-signature .tagline {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--red-btn);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 26px;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.25s ease;
+}
+
+.btn-primary:hover {
+  background: var(--red-btn-hover);
+  transform: translateY(-2px);
+}
+
+/* Footer */
+.site-footer {
+  background: var(--navy-footer);
+  color: #cbd5e1;
+  text-align: center;
+  padding: 24px 0;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.delay-1 {
+  animation-delay: 0.2s;
+  opacity: 0;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive Media Queries */
+@media (max-width: 900px) {
+  .books-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) { 
+  .header-inner {
+    flex-direction: column;
+    height: auto;
+    padding: 14px 0;
+    gap: 10px;
+  }
+
+  .nav-links {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .books-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-closing {
+    padding: 22px 18px;
+  }
+}
+
+
+/* Header and navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid var(--border-color);
+  backdrop-filter: blur(12px);
+}
+.header-container {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+.brand-logo { display: inline-flex; align-items: center; flex-shrink: 0; }
+.brand-logo img, .footer-logo-box img { display: block; max-width: 100%; height: auto; background-color: white; }
+.main-nav { display: flex; align-items: center; gap: 18px; }
+.nav-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(10px, 1.5vw, 22px);
+  list-style: none;
+}
+.nav-link {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-size: .94rem;
+  font-weight: 600;
+  padding: 8px 0;
+}
+.nav-link:hover, .nav-link.active { color: var(--red-btn); }
+.header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.btn-block { width: 100%; }
+.mobile-menu-btn, .mobile-nav-extra { display: none; }
+
+/* Responsive ad placeholders: replace the placeholder text with an ad provider's code later. */
+.ad-slot {
+  width: 100%;
+  min-width: 0;
+  min-height: 110px;
+  margin: 26px auto;
+  padding: 12px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  text-align: center;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #64748b;
+  font: 500 .82rem/1.5 'Poppins', sans-serif;
+}
+.ad-slot--top { margin-top: 0; }
+.ad-slot--in-article { min-height: 180px; margin: 34px auto; }
+.ad-slot--bottom { min-height: 110px; margin-bottom: 0; }
+.ad-slot ins, .ad-slot iframe, .ad-slot img {
+  max-width: 100%;
+}
+.ad-slot[data-ad-ready="true"] .ad-placeholder { display: none; }
+
+/* Footer */
+.site-footer { margin-top: 30px; }
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(3, 1fr);
+  gap: 28px;
+  padding-top: 38px;
+  padding-bottom: 32px;
+  text-align: left;
+}
+.footer-tagline { margin-top: 12px; color: #cbd5e1; }
+.footer-heading { color: #fff; font-size: 1rem; margin-bottom: 12px; }
+.footer-links { list-style: none; display: grid; gap: 8px; }
+.footer-links a { color: #cbd5e1; text-decoration: none; overflow-wrap: anywhere; }
+.footer-links a:hover { color: #fff; text-decoration: underline; }
+.footer-bottom { border-top: 1px solid rgba(203, 213, 225, .2); }
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+.footer-bottom-inner p { margin: 0; }
+
+/* Responsive content refinements */
+img, video, iframe { max-width: 100%; }
+.blog-article, .blog-section, .blog-closing { min-width: 0; }
+.blog-section p, .blog-closing p { overflow-wrap: anywhere; }
+.banner-img { height: auto; }
+.book-card { min-width: 0; }
+.btn-primary { max-width: 100%; text-align: center; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+
+@media (max-width: 980px) {
+  .header-container { gap: 14px; }
+  .main-nav { gap: 12px; }
+  .nav-list { gap: 10px; }
+  .nav-link { font-size: .88rem; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+  .header-container {
+    min-height: 68px;
+    flex-wrap: wrap;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .brand-logo img { width: 138px; height: auto; }
+  .header-actions { margin-left: auto; }
+  .header-follow-btn { display: none; }
+  .mobile-menu-btn { display: inline-grid; }
+  .main-nav {
+    display: none;
+    order: 3;
+    flex: 0 0 100%;
+    width: 100%;
+    padding: 12px 0 4px;
+    border-top: 1px solid var(--border-color);
+  }
+  .main-nav.is-open { display: flex; flex-direction: column; align-items: stretch; }
+  .nav-list { flex-direction: column; align-items: stretch; gap: 2px; }
+  .nav-list li { width: 100%; }
+  .nav-link { display: block; padding: 9px 6px; font-size: .98rem; }
+  .mobile-nav-extra { display: block; margin-top: 10px; }
+  .blog-wrapper { padding: 28px 0 44px; }
+  .container { padding-left: 16px; padding-right: 16px; }
+  .banner-box { border-radius: 12px; margin-bottom: 30px; }
+  .blog-section { margin-bottom: 34px; }
+  .books-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .book-info { padding: 13px; }
+  .book-info h3 { font-size: 1rem; }
+  .book-info p { font-size: .88rem; }
+  .callout-box { padding: 17px; }
+  .ad-slot { min-height: 90px; margin: 22px auto; }
+  .ad-slot--in-article { min-height: 130px; }
+  .footer-bottom-inner { flex-direction: column; text-align: center; }
+}
+
+@media (max-width: 420px) {
+  body { font-size: 15px; line-height: 1.75; }
+  .container { padding-left: 13px; padding-right: 13px; }
+  .blog-wrapper { padding-top: 22px; }
+  .blog-title { font-size: clamp(1.45rem, 7vw, 1.8rem); }
+  .hero-quote { padding: 15px; font-size: .98rem; }
+  .books-grid { grid-template-columns: 1fr; gap: 18px; }
+  .book-cover-wrap { aspect-ratio: 3 / 4; }
+  .book-cover { object-fit: contain; }
+  .mini-story-card { padding: 17px; }
+  .blog-closing { padding: 20px 15px; }
+  .ad-slot { padding: 8px; font-size: .75rem; }
+  .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+    <header class="site-header" id="top">
+    <div class="container header-container">
+      <!-- Replaceable Logo Image -->
+      <a href="../index.html" class="brand-logo" aria-label="Hope Pages Home">
+        <img src="../images/logo.png" alt="Hope Pages Logo" width="160" height="44" />
+      </a>
+
+      <!-- Desktop & Mobile Navigation -->
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link active">Home</a></li>
+          <li><a href="../about.html" class="nav-link">About</a></li>
+          <li><a href="../index.html #free-books-section" class="nav-link">Free Books</a></li>
+          <li><a href="../index.html #blog-section" class="nav-link">Blog</a></li>
+          <li><a href="../index.html #contact-section" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-extra">
+          <a href="https://www.amazon.in/stores/author/B0CGZGFM3H" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">20+ Follow Us</a>
+        </div>
+      </nav>
+
+      <!-- Header Right Actions -->
+      <div class="header-actions">
+        <!-- Search Button: Opens instant search panel AND supports linking to search.html -->
+        <a href="search.html" class="icon-btn search-toggle-btn" aria-label="Search">
+         <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+
+        <!-- Configurable Follow Button (Desktop) -->
+        <a
+          href="https://www.amazon.in/stores/author/B0CGZGFM3H"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary header-follow-btn"
+          id="header-follow-link"
+        >
+          20+ Follow
+        </a>
+
+        <!-- Mobile Hamburger Menu Toggle -->
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    
+
+  </header>
+
+  <!-- Main Blog Container -->
+  <main class="blog-wrapper">
+    <article class="container blog-article">
+
+      <!-- Future ad slot: top banner -->
+      <aside class="ad-slot ad-slot--top" aria-label="Advertisement" data-ad-slot="top">
+        <span class="ad-placeholder">Advertisement space · responsive banner slot</span>
+      </aside>
+
+      <!-- Blog Header -->
+      <header class="blog-header fade-up">
+        <span class="badge">எழுத்தாளர் பக்கம் • Hope Pages</span>
+        <h1 class="blog-title">Hope Pages – என் எழுத்துப் பயணம், என் கனவுகள்!</h1>
+        <p class="author-meta">ஆசிரியர்: <strong>ஹரி பிரசாத் மு. (Hari Prasath M.)</strong></p>
+        <blockquote class="hero-quote">
+          “ஒவ்வொரு மனிதனுக்குள்ளும் ஒரு கதை இருக்கிறது; ஒவ்வொரு கதைக்குள்ளும் ஒரு நம்பிக்கை இருக்கிறது.”
+        </blockquote>
+      </header>
+
+      <!-- Banner Image -->
+      <div class="banner-box fade-up delay-1">
+        <img src="../images/banner/post1.png" alt="Hope Pages – என் எழுத்துப் பயணம், என் கனவுகள் பேனர்" class="banner-img">
+      </div>
+
+      <!-- Introduction Section -->
+      <section class="blog-section reveal">
+        <h2>வணக்கம் வாசகர்களே!</h2>
+        <p>எனது <strong>Hope Pages</strong> இணையதளத்திற்கு உங்கள் அனைவரையும் அன்புடன் வரவேற்கிறேன்.</p>
+        <p>எழுத்து என்பது வெறும் சொற்களை ஒன்றிணைப்பது மட்டுமல்ல. அது நம் மனதில் தோன்றும் எண்ணங்களையும், நாம் கடந்து வந்த பாதைகளையும், வாழ்க்கை நமக்குக் கற்றுக்கொடுத்த பாடங்களையும் மற்றவர்களுடன் பகிர்ந்துகொள்ளும் ஓர் அழகான பயணம்.</p>
+        <p>எனது கதைகளும் அப்படிப்பட்டவைதான். வாழ்க்கை, ஏழ்மை, கல்வி, குடும்பம், மனிதநேயம், உணர்வுகள், தன்னம்பிக்கை, கனவுகள் என மனித வாழ்க்கையுடன் தொடர்புடைய பல அம்சங்களை என் எழுத்துகளின் வழியாகப் பகிர்ந்துகொள்ள விரும்புகிறேன்.</p>
+        <p>இந்தப் பயணத்தில் ஒவ்வொரு கதையும் எனக்கொரு அனுபவம். ஒவ்வொரு தலைப்பும் ஒரு சிந்தனை. ஒவ்வொரு சொல்லும் ஒருவருடைய மனதில் நம்பிக்கையை விதைக்க வேண்டும் என்பதே என் விருப்பம்.</p>
+      </section>
+
+      <!-- Timeline & 6 Book Covers Showcase -->
+      <section class="blog-section reveal">
+        <h2>என் எழுத்துப் பயணத்தில் மலர்ந்த கதைகள்</h2>
+        <p>எனது எழுத்துப் பயணத்தில் வெவ்வேறு ஆண்டுகளில் உருவான படைப்புகள்:</p>
+
+        <div class="books-grid">
+          <!-- Book 1 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img src="https://m.media-amazon.com/images/I/41eEojOadtL._SY445_SX342_QL70_FMwebp_.jpg" alt="வெற்றி உன்னிடம் புத்தக அட்டை" class="book-cover">
+              <span class="year-tag">2023</span>
+            </div>
+            <div class="book-info">
+              <h3>வெற்றி உன்னிடம்</h3>
+              <p>தன்னம்பிக்கையையும் நமக்குள் மறைந்திருக்கும் வெற்றியின் ஆற்றலையும் நினைவூட்டும் படைப்பு.</p>
+            </div>
+          </div>
+
+          <!-- Book 2 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img src="https://m.media-amazon.com/images/I/61T7xpEmZwL._SY425_.jpg" alt="நான் கண்ட தெய்வம் புத்தக அட்டை" class="book-cover">
+              <span class="year-tag">2024</span>
+            </div>
+            <div class="book-info">
+              <h3>நான் கண்ட தெய்வம்</h3>
+              <p>மனிதநேயத்திலும் அன்பிலும் தெய்வீகத்தை உணரச் செய்யும் கதை.</p>
+            </div>
+          </div>
+
+          <!-- Book 3 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img src="https://m.media-amazon.com/images/I/710j19JPLRL._SY425_.jpg" alt="உணர்வு இல்லம் புத்தக அட்டை" class="book-cover">
+              <span class="year-tag">2025</span>
+            </div>
+            <div class="book-info">
+              <h3>உணர்வு இல்லம்</h3>
+              <p>உணர்வுகளின் மதிப்பையும் வாழ்க்கையின் அர்த்தத்தையும் சிந்திக்க வைக்கும் படைப்பு.</p>
+            </div>
+          </div>
+
+          <!-- Book 4 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img src="https://m.media-amazon.com/images/I/818w8gx2eCL._SL1500_.jpg" alt="ஏழ்மையில் பிறந்தேன் புத்தக அட்டை" class="book-cover">
+              <span class="year-tag">2025</span>
+            </div>
+            <div class="book-info">
+              <h3>ஏழ்மையில் பிறந்தேன்</h3>
+              <p>ஏழ்மையைத் தாண்டி உன்னதமான வாழ்க்கையை நோக்கிச் செல்லும் நம்பிக்கையின் பயணம்.</p>
+            </div>
+          </div>
+
+          <!-- Book 5 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img src="https://m.media-amazon.com/images/I/71bJXgx6RLL._SY425_.jpg" alt="உடைந்த வளையல் புத்தக அட்டை" class="book-cover">
+              <span class="year-tag">2026</span>
+            </div>
+            <div class="book-info">
+              <h3>உடைந்த வளையல்</h3>
+              <p>மதுப்பழக்கம் ஒரு குடும்பத்தின் மகிழ்ச்சியையும் அமைதியையும் எவ்வாறு பாதிக்கிறது என்பதை வெளிப்படுத்தும் கதை.</p>
+            </div>
+          </div>
+
+          <!-- Book 6 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img src="https://m.media-amazon.com/images/I/517ElUjQz1L._SY445_SX342_QL70_FMwebp_.jpg" alt="சிறகுகள் முளைக்கும் நேரம் புத்தக அட்டை" class="book-cover">
+              <span class="year-tag">2026</span>
+            </div>
+            <div class="book-info">
+              <h3>சிறகுகள் முளைக்கும் நேரம்</h3>
+              <p>வறுமையால் வாய்ப்புகள் பறிக்கப்பட்டாலும் கனவுகளை இழக்காத ஒரு சிறுவனின் நம்பிக்கையைப் பேசும் கதை.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Story 1 -->
+      <section class="blog-section story-highlight reveal">
+        <h2>ஏழ்மையில் பிறந்தேன் – உன்னதம் நோக்கிச் சென்றேன்</h2>
+        <p>நான் பிறந்தது ஏழ்மையில். வசதிகள் குறைவாகவும், வாழ்க்கை பல சிக்கல்களுடனும் இருக்கலாம். ஆனால், என் கனவுகள் மட்டும் ஏழ்மையானவை அல்ல.</p>
+        <p>கல்வியின் மூலம் வாழ்க்கையை உயர்த்த வேண்டும்; என் குடும்பத்தின் நிலையை மேம்படுத்த வேண்டும்; என்னுடைய உழைப்பால் சாதிக்க வேண்டும்; சமூகத்திற்கும் பயனுள்ள மனிதனாக வாழ வேண்டும் என்ற எண்ணமே இந்தப் படைப்பின் அடிப்படை.</p>
+        <p>ஏழ்மையில் பிறப்பது நமது தவறல்ல. ஆனால், நமது வாழ்க்கையை மேம்படுத்துவதற்கான வாய்ப்புகளைத் தேடுவதும், கிடைக்கும் வாய்ப்புகளைப் பயன்படுத்துவதும், தடைகள் வந்தாலும் நம்பிக்கையுடன் முன்னேறுவதும் முக்கியம்.</p>
+        <p>கல்வி ஒரு மனிதனின் வாழ்க்கையை மாற்றக்கூடிய ஆயுதம். உழைப்பு அவனுடைய பலம். மனவலிமை அவனுடைய துணை. நம்பிக்கை அவனுடைய வழிகாட்டி.</p>
+        <div class="callout-box">
+          <p>இந்தப் படைப்பின் மூலம், வாழ்க்கையில் போராடிக்கொண்டிருக்கும் ஒவ்வொருவருக்கும் ஒரு செய்தியைச் சொல்ல விரும்புகிறேன்:</p>
+          <strong>“நீ எங்கே பிறந்தாய் என்பது உன் தொடக்கம் மட்டுமே; எங்கே செல்லப் போகிறாய் என்பதைத் தீர்மானிப்பது உன் முயற்சி!”</strong>
+        </div>
+      </section>
+
+      <!-- Three Motivational Stories -->
+      <section class="blog-section reveal">
+        <h2>மூன்று ஊக்கமளிக்கும் கதைகள்</h2>
+        <div class="three-stories-list">
+          <div class="mini-story-card">
+            <h3>1. வெற்றி உன்னிடம்</h3>
+            <p>வெற்றியை நாம் பல நேரங்களில் வெளியில் தேடுகிறோம். ஆனால், வெற்றிக்கான முதல் படி நமக்குள் இருக்கும் தன்னம்பிக்கையை அடையாளம் காண்பதுதான்.</p>
+            <p>நம்முடைய திறமைகளை நம்புவது, தோல்விகளிலிருந்து கற்றுக்கொள்வது, விடாமுயற்சியுடன் முன்னேறுவது ஆகியவற்றின் முக்கியத்துவத்தை எடுத்துரைக்கும் படைப்பு இது.</p>
+          </div>
+
+          <div class="mini-story-card">
+            <h3>2. நான் கண்ட தெய்வம்</h3>
+            <p>தெய்வத்தைத் தேடி நாம் பல இடங்களுக்குச் செல்கிறோம். ஆனால், உண்மையான அன்பு காட்டும் ஒரு மனிதரிடமும், துன்பத்தில் உதவும் ஒரு கரத்திலும், எதிர்பார்ப்பின்றி நன்மை செய்யும் ஓர் உள்ளத்திலும் தெய்வீகத்தை உணர முடியும்.</p>
+            <p>மனிதநேயம், அன்பு, கருணை ஆகியவற்றின் மதிப்பைச் சிந்திக்க வைக்கும் கதை இது.</p>
+          </div>
+
+          <div class="mini-story-card">
+            <h3>3. உணர்வு இல்லம்</h3>
+            <p>மனித வாழ்க்கையில் உணர்வுகளுக்கு மிகப்பெரிய இடம் உண்டு. சில நேரங்களில் நாம் நம்முடைய உணர்வுகளையே புரிந்துகொள்ளாமல் வாழ்கிறோம்.</p>
+            <p>தன்னுள் மறைந்திருக்கும் உணர்வுகளை அறிந்து, அவற்றின் வழியாக வாழ்க்கையின் அர்த்தத்தைப் புரிந்துகொள்ளும் பயணத்தை மையமாகக் கொண்ட படைப்பு இது.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Future ad slot: in-article -->
+      <aside class="ad-slot ad-slot--in-article" aria-label="Advertisement" data-ad-slot="in-article">
+        <span class="ad-placeholder">Advertisement space · in-article slot</span>
+      </aside>
+
+      <!-- Featured Story: Udaintha Valaiyal -->
+      <section class="blog-section reveal">
+        <h2>உடைந்த வளையல் – ஒரு குடும்பத்தின் அமைதி உடையும் தருணம்</h2>
+        <p>ஒரு சாதாரண குடும்பம். அன்பான தாய். உழைக்கும் தந்தை. கனவுகளுடன் வாழும் இரண்டு பிள்ளைகள்.</p>
+        <p>பெரிய வசதிகள் இல்லாவிட்டாலும், அந்தக் குடும்பத்தில் அன்பு இருந்தது. சிறிய வீடு, சிறிய ஆசைகள், ஆனால் ஒருவருக்கொருவர் துணையாக நிற்கும் பெரிய பாசம்.</p>
+        <p>ஆனால், ஒரு நாள் அந்தக் குடும்பத்தின் வாழ்க்கைக்குள் மெதுவாக நுழைகிறது ஒரு பழக்கம் — <strong>குடிப்பழக்கம்</strong>.</p>
+        <p>முதலில் அது ஒரு சாதாரண விஷயமாகத் தோன்றுகிறது. பின்னர் ஒரு பழக்கமாக மாறுகிறது. நாளடைவில் அந்தப் பழக்கம் குடும்பத்தின் நிம்மதியையும் மகிழ்ச்சியையும் சிதைக்கத் தொடங்குகிறது.</p>
+        <p>கடன் அதிகரிக்கிறது. உடல்நலப் பிரச்சினைகள் உருவாகின்றன. வேலை பாதிக்கப்படுகிறது. வீட்டில் சண்டைகள் அதிகரிக்கின்றன. ஒருகாலத்தில் அன்பால் நிறைந்திருந்த குடும்பத்தில் வேதனையும் பயமும் நிறையத் தொடங்குகின்றன.</p>
+        <p>இந்த மாற்றங்களின் நடுவே, ஒரு குடும்பத்தின் மகிழ்ச்சி எவ்வாறு சிதைகிறது என்பதையும், ஒரு தீய பழக்கம் அதன் தாக்கத்தை ஒருவரிடம் மட்டும் நிறுத்திக்கொள்ளாமல் குடும்பத்தையே எவ்வாறு பாதிக்கிறது என்பதையும் இந்தக் கதை வெளிப்படுத்துகிறது.</p>
+        <p>உடைந்த வளையல் என்பது ஒரு பொருள் உடைவதைப் பற்றிய கதை மட்டுமல்ல. அன்பு, குடும்ப அமைதி, நம்பிக்கை ஆகியவை உடைந்துபோகும் வலியையும் நினைவூட்டும் தலைப்பு.</p>
+        <div class="callout-box warning-tint">
+          <p>இந்தக் கதை வாசகர்களிடம் ஒரு கேள்வியை எழுப்ப வேண்டும்: <strong>நம்முடைய ஒரு பழக்கம் நம்மை மட்டுமா பாதிக்கிறது, அல்லது நம்மை நம்பி வாழும் மனிதர்களின் வாழ்க்கையையும் பாதிக்கிறதா?</strong></p>
+        </div>
+      </section>
+
+      <!-- Featured Story: Siragugal Mulaikkum Neram -->
+      <section class="blog-section reveal">
+        <h2>சிறகுகள் முளைக்கும் நேரம் – கனவுகளுக்குச் சிறகுகள் கிடைக்கும் தருணம்</h2>
+        <p>வறுமை அவனது கல்வியைப் பறித்தது. குடும்பப் பொறுப்பு அவனது குழந்தைப் பருவத்தை மாற்றியது. ஆனால், அவனது மனதில் இருந்த கனவுகளை மட்டும் யாராலும் அழிக்க முடியவில்லை.</p>
+        <p>ஒரு பழைய பள்ளிப் பையுடன் கிராமத்தின் மண் பாதையில் நிற்கும் அந்தச் சிறுவன், வாழ்க்கையின் கடினமான சூழ்நிலைகளுக்கு முன்னால் நின்றுகொண்டிருக்கிறான்.</p>
+        <p>அவனுக்குப் பின்னால் முளைக்கும் தங்க நிறச் சிறகுகள், அவனது நம்பிக்கையையும் விடாமுயற்சியையும் குறிக்கின்றன.</p>
+        <p>இருளைக் கிழித்து உதிக்கும் சூரியனைப் போல, அவனது வாழ்க்கையிலும் ஒரு புதிய விடியல் பிறக்கப்போகிறது என்ற நம்பிக்கையை இந்தக் கதை விதைக்கிறது.</p>
+        <p>இது வெறும் ஒரு சிறுவனின் கதை அல்ல. வறுமையிலும் கனவு காணும் ஒவ்வொரு குழந்தையின் கதை. குடும்பப் பொறுப்புகளுக்காகத் தங்களது ஆசைகளை ஒதுக்கிவைக்கும் இளைஞர்களின் கதை. வாய்ப்புகள் இல்லாவிட்டாலும் மனதிற்குள் நம்பிக்கையைப் பாதுகாத்துக்கொள்ளும் ஒவ்வொருவரின் கதையும் கூட.</p>
+        <blockquote class="hero-quote">
+          “வாழ்க்கை உன் சிறகுகளை வெட்டலாம்; ஆனால் பறக்க வேண்டும் என்ற உன் கனவை அல்ல.”
+        </blockquote>
+        <p>இந்த வரிகள் எனக்கு மிகவும் பிடித்த ஒரு வாழ்க்கைச் சிந்தனையை வெளிப்படுத்துகின்றன. நம்முடைய சூழ்நிலைகள் நம்முடைய பயணத்தைத் தாமதப்படுத்தலாம்; ஆனால் நம்பிக்கையையும் முயற்சியையும் கைவிடாமல் இருந்தால் புதிய பாதைகளைத் தேட முடியும்.</p>
+      </section>
+
+      <!-- Purpose of Writing -->
+      <section class="blog-section reveal">
+        <h2>என் எழுத்துகளின் நோக்கம்</h2>
+        <p>எனது கதைகள் வாசகர்களுக்கு வெறும் பொழுதுபோக்கை மட்டும் வழங்க வேண்டும் என்று நான் நினைக்கவில்லை.</p>
+        <p>அவை ஒருவருக்குத் தன்னம்பிக்கையைக் கொடுக்க வேண்டும். மற்றொருவருக்கு குடும்பத்தின் மதிப்பை உணர்த்த வேண்டும். இன்னொருவருக்கு மனிதநேயத்தின் அர்த்தத்தைப் புரியவைக்க வேண்டும். வாழ்க்கையில் சிரமங்களை எதிர்கொள்பவர்களுக்கு, தங்களுடைய பயணத்தைத் தொடர ஒரு சிறிய நம்பிக்கையையாவது வழங்க வேண்டும்.</p>
+        <p>என்னுடைய ஒவ்வொரு படைப்பும் வெவ்வேறு அனுபவங்களையும் உணர்வுகளையும் பேசினாலும், அவற்றை இணைக்கும் ஒரு பொதுவான நூல் இருக்கிறது — <strong>வாழ்க்கையை நம்பிக்கையுடன் எதிர்கொள்வது</strong>.</p>
+      </section>
+
+      <!-- Closing & Author Signature -->
+      <section class="blog-closing reveal">
+        <h2>Hope Pages – நம்பிக்கையின் புதிய தொடக்கம்</h2>
+        <p>எனது எழுத்துப் பயணத்தில் நீங்கள் அனைவரும் பங்கெடுப்பது எனக்கு மகிழ்ச்சி அளிக்கிறது.</p>
+        <p>இந்த இணையதளத்தின் வழியாக என் கதைகளையும், அவை சொல்லும் வாழ்க்கைப் பாடங்களையும், என் எழுத்தின் பின்னால் இருக்கும் சிந்தனைகளையும் உங்களுடன் தொடர்ந்து பகிர்ந்துகொள்ள விரும்புகிறேன்.</p>
+        <p>என் கதைகளை வாசியுங்கள். உங்களுக்குப் பிடித்த வரிகளை மற்றவர்களுடன் பகிருங்கள். உங்கள் கருத்துகளையும் எண்ணங்களையும் தெரிவியுங்கள்.</p>
+        <p>ஏனெனில், ஓர் எழுத்தாளரின் வார்த்தைகள் வாசகரின் மனதைச் சென்றடையும் தருணத்தில்தான் அந்த எழுத்துப் பயணம் முழுமை பெறுகிறது.</p>
+        <p class="closing-motto">எழுதுவது என் பயணம். வாசிப்பது உங்கள் பயணம். நம்பிக்கையைப் பகிர்ந்துகொள்வது நம் அனைவரின் பயணம்.</p>
+
+        <div class="author-signature">
+          <p>அன்புடன்,</p>
+          <h3>ஹரி பிரசாத் மு. (Hari Prasath M.)</h3>
+          <p class="tagline">Hope Pages – ஒவ்வொரு கதையிலும் ஒரு நம்பிக்கை; ஒவ்வொரு நம்பிக்கையிலும் ஒரு புதிய தொடக்கம்.</p>
+          <a href="../index.html#books" class="btn-primary">எனது புத்தகங்களைப் பார்க்க</a>
+        </div>
+      </section>
+
+      <!-- Future ad slot: bottom banner -->
+      <aside class="ad-slot ad-slot--bottom" aria-label="Advertisement" data-ad-slot="bottom">
+        <span class="ad-placeholder">Advertisement space · bottom banner slot</span>
+      </aside>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+ 
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Brand Column -->
+      <div class="footer-brand-col">
+        <a href="../index.html" class="footer-logo-box" aria-label="Hope Pages Home">
+          <img src="../images/logo.png" alt="Hope Pages Logo" width="150" height="42" loading="lazy" />
+        </a>
+        <p class="footer-tagline">
+          Once you learn to read, you will be forever free
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms and Conditions</a></li>
+          <li><a href="../disclaimer.html">Disclaimer</a></li>
+          <li><a href="../index.html #contact-section">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Social Media</h3>
+        <ul class="footer-links">
+          <li>
+            <a href="https://www.instagram.com/_hope_pages" target="_blank" rel="noopener noreferrer" id="footer-instagram-link">
+              Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://youtube.com/@kidspark-123?si=Qegka-gsSL0_V1my" target="_blank" rel="noopener noreferrer" id="footer-youtube-link">
+              YouTube
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Shop & Resources -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Shop &amp; Resources</h3>
+        <ul class="footer-links">
+          <li><a href="https://www.amazon.in/stores/author/B0CGZGFM3H">Amazon</a></li>
+          <li><a href="https://hopepages.gumroad.com/">Gumroad</a></li>
+          <li><a href="../index.html #free-books-section">Free Books</a></li>
+          <li><a href="../index.html #blog-section">Blog</a></li>
+          <!-- <li><a href="#affiliate-disclosure">Affiliate Disclosure</a></li> -->
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> Hope Pages. All rights reserved.</p>
+        <p> Designed & Developed by Rihaa Web</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Responsive navigation, copyright year, and scroll reveal -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const menuButton = document.getElementById("mobile-menu-btn");
+      const navigation = document.getElementById("main-nav");
+
+      if (menuButton && navigation) {
+        menuButton.addEventListener("click", () => {
+          const isOpen = navigation.classList.toggle("is-open");
+          menuButton.setAttribute("aria-expanded", String(isOpen));
+          menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        });
+
+        navigation.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            navigation.classList.remove("is-open");
+            menuButton.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      const year = document.getElementById("current-year");
+      if (year) year.textContent = String(new Date().getFullYear());
+
+      const reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("active");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => observer.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("active"));
+      }
+    });
+  </script>
+
+</body>
+</html>
