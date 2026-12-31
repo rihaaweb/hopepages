@@ -131,7 +131,7 @@ const BOOKS_DATA = [
     description: 'A fun fruit coloring book with 20 pages of simple fruit illustrations for kids to color and enjoy.',
     priceLabel: 'Free',
     type: 'free',
-    url: '/gumroad/kids-Fruit-Coloring-Book-for-free.html', // Replace with your authorized PDF path
+    url: 'https://hopepages.gumroad.com/l/kids-free-activity-book', // Replace with your authorized PDF path
     ctaText: 'Free Download',
     keywords: ["பழங்கள் வண்ணம் தீட்டுதல்", "குழந்தைகள் ஓவியம்", "பழங்களின் பெயர்கள்", "free fruit coloring book", "kids coloring pages", "preschool activities", "fruit activity book"]
   },
@@ -201,7 +201,7 @@ const BOOKS_DATA = [
     description: 'Help little kids build healthy habits through simple daily routines, good manners, cleanliness, and kindness. Small steps today create a happy, healthy, and bright future! 💖',
     priceLabel: 'Free',
     type: 'free',
-    url: 'gumroad/good-Habits-for-Little-Kids.html', // Replace with your authorized PDF path
+    url: 'https://hopepages.gumroad.com/l/GoodHabitsforLittleKids', // Replace with your authorized PDF path
     ctaText: 'Free Download',
      keywords: ["good habits for kids", "kids daily routines", "good manners for children", "healthy habits for kids", "early learning"]
   },
@@ -215,7 +215,7 @@ const BOOKS_DATA = [
     description: 'A fun and creative animal colouring book for kids!',
     priceLabel: 'Free',
     type: 'free',
-    url: 'gumroad/animals-colouring-book-for-kids.html', // Replace with your authorized PDF path
+    url: 'https://hopepages.gumroad.com/l/Animalscolouringbookforkids', // Replace with your authorized PDF path
     ctaText: 'Free Download',
      keywords: ["animals colouring book", "animal coloring pages", "cute animals for kids", "kids activity book", "preschool coloring"]
   },
@@ -229,7 +229,7 @@ const BOOKS_DATA = [
     description: 'Make learning fun with our Alphabet Coloring Book',
     priceLabel: 'Free',
     type: 'free',
-    url: 'gumroad/alphabet-Coloring-Book-for-Kids.html', // Replace with your authorized PDF path
+    url: 'https://hopepages.gumroad.com/l/AlphabetColoringBookforKids', // Replace with your authorized PDF path
     ctaText: 'Free Download',
      keywords: ["alphabet coloring book", "ABC coloring pages", "letter recognition", "alphabet learning for kids", "preschool activities"]
   },
@@ -243,7 +243,7 @@ const BOOKS_DATA = [
     description: ' Dot-to-Dot',
     priceLabel: 'Free',
     type: 'free',
-    url: 'gumroad/color-me-happy.html', // Replace with your authorized PDF path
+    url: 'https://hopepages.gumroad.com/l/COLORMEHAPPY', // Replace with your authorized PDF path
     ctaText: 'Free Download',
      keywords: ["color me happy", "kids activity book", "animal colouring", "sudoku for kids", "dot to dot puzzles"]
   },
